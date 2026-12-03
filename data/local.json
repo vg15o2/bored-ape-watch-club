@@ -93,14 +93,14 @@
   ],
   "agent": {
     "last_reasoned_at": "2026-12-03T12:00:49Z",
-    "mode": "observation-and-analysis",
+    "mode": "observation-only",
     "next_check_minutes": 15,
     "state": "watching",
     "summary": "Checked local project notes, engineering sources and public endpoints."
   },
   "availability": {
     "cloud_observed_at": null,
-    "local_observed_at": "2026-12-03T12:00:49Z",
+    "local_observed_at": "2026-12-03T12:15:49Z",
     "local_requires_laptop": true
   },
   "findings": [
@@ -110,7 +110,7 @@
       "evidence": [
         "themis-notes-state"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:27:40Z",
       "id": "codex-dated-note-evidence-themis-notes-state",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -126,7 +126,7 @@
       "evidence": [
         "themis-ready"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:13:15Z",
       "id": "codex-endpoint-auth-required-themis-ready",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -142,7 +142,7 @@
       "evidence": [
         "themis-health"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:13:15Z",
       "id": "codex-endpoint-responding-themis-health",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -158,7 +158,7 @@
       "evidence": [
         "themis-homepage"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:27:40Z",
       "id": "codex-endpoint-responding-themis-homepage",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -174,7 +174,7 @@
       "evidence": [
         "themis-corpus-repair-work"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:13:15Z",
       "id": "codex-staged-inventory-themis-corpus-repair-work",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -190,7 +190,7 @@
       "evidence": [
         "themis-corpus-repair"
       ],
-      "evidence_state": "current",
+      "evidence_state": "historical",
       "first_seen_at": "2026-12-03T11:13:15Z",
       "id": "codex-worktree-changes-themis-corpus-repair",
       "last_seen_at": "2026-12-03T12:01:02Z",
@@ -249,7 +249,7 @@
       "title": "Project experiments: Dated project statement recorded"
     }
   ],
-  "generated_at": "2026-12-03T12:01:02Z",
+  "generated_at": "2026-12-03T12:15:49Z",
   "project": {
     "id": "themis",
     "name": "Themis"
@@ -257,9 +257,9 @@
   "reasoning": {
     "last_run_at": "2026-12-03T12:00:49Z",
     "provider": "codex-chatgpt",
-    "state": "ready",
+    "state": "limited",
     "steps": [],
-    "summary": "Reviewed 12 sources and recorded 6 evidence-linked findings."
+    "summary": "The UTC daily investigation limit was reached."
   },
   "schema_version": 1,
   "sources": [
@@ -276,7 +276,7 @@
       "id": "themis-notes-readme",
       "kind": "notes",
       "label": "Monitor guide",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "scope": "local",
       "state": "watching"
     },
@@ -321,7 +321,7 @@
       "id": "themis-notes-state",
       "kind": "notes",
       "label": "Project state",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "scope": "local",
       "state": "watching"
     },
@@ -343,7 +343,7 @@
       "id": "themis-notes-decisions",
       "kind": "notes",
       "label": "Project decisions",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "scope": "local",
       "state": "watching"
     },
@@ -385,7 +385,7 @@
       "id": "themis-notes-experiments",
       "kind": "notes",
       "label": "Project experiments",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "scope": "local",
       "state": "watching"
     },
@@ -399,7 +399,7 @@
       "id": "themis",
       "kind": "git",
       "label": "Themis lineage",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "scope": "local",
       "state": "watching"
     },
@@ -413,19 +413,19 @@
       "id": "themis-corpus-repair",
       "kind": "git",
       "label": "Themis corpus operators",
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:46Z",
       "scope": "local",
       "state": "watching"
     },
     {
       "facts": {
         "directory_count": 99317,
-        "file_count": 267783
+        "file_count": 267807
       },
       "id": "themis-corpus-repair-work",
       "kind": "staging",
       "label": "Themis staged artifact workspace",
-      "observed_at": "2026-12-03T12:00:48Z",
+      "observed_at": "2026-12-03T12:15:48Z",
       "scope": "local",
       "state": "watching"
     },
@@ -439,7 +439,7 @@
       "id": "themis-apex",
       "kind": "git",
       "label": "Themis Apex application snapshot",
-      "observed_at": "2026-12-03T12:00:48Z",
+      "observed_at": "2026-12-03T12:15:48Z",
       "scope": "local",
       "state": "watching"
     },
@@ -453,45 +453,45 @@
       "id": "themis-forge",
       "kind": "git",
       "label": "Themis Forge evaluation",
-      "observed_at": "2026-12-03T12:00:48Z",
+      "observed_at": "2026-12-03T12:15:48Z",
       "scope": "local",
       "state": "watching"
     },
     {
       "facts": {
-        "latency_ms": 592,
+        "latency_ms": 883,
         "status_code": 200
       },
       "id": "themis-homepage",
       "kind": "http",
       "label": "Public homepage",
-      "observed_at": "2026-12-03T12:00:48Z",
+      "observed_at": "2026-12-03T12:15:49Z",
       "scope": "local",
       "state": "healthy",
       "url": "https://themis.apexflo.ai/"
     },
     {
       "facts": {
-        "latency_ms": 531,
+        "latency_ms": 189,
         "status_code": 200
       },
       "id": "themis-health",
       "kind": "http",
       "label": "Public health endpoint",
-      "observed_at": "2026-12-03T12:00:49Z",
+      "observed_at": "2026-12-03T12:15:49Z",
       "scope": "local",
       "state": "healthy",
       "url": "https://themis.apexflo.ai/api/v2/health"
     },
     {
       "facts": {
-        "latency_ms": 300,
+        "latency_ms": 414,
         "status_code": 401
       },
       "id": "themis-ready",
       "kind": "http",
       "label": "Readiness endpoint",
-      "observed_at": "2026-12-03T12:00:49Z",
+      "observed_at": "2026-12-03T12:15:49Z",
       "scope": "local",
       "state": "auth-required",
       "url": "https://themis.apexflo.ai/api/v2/ready"
@@ -499,7 +499,7 @@
   ],
   "watches": {
     "engineering": {
-      "observed_at": "2026-12-03T12:00:48Z",
+      "observed_at": "2026-12-03T12:15:48Z",
       "source_ids": [
         "themis",
         "themis-corpus-repair",
@@ -511,7 +511,7 @@
       "summary": "Observed 5 of 5 registered engineering sources."
     },
     "health": {
-      "observed_at": "2026-12-03T12:00:49Z",
+      "observed_at": "2026-12-03T12:15:49Z",
       "source_ids": [
         "themis-homepage",
         "themis-health",
@@ -521,7 +521,7 @@
       "summary": "2 responding, 1 requiring authentication, 0 returning errors, 0 unavailable."
     },
     "progress": {
-      "observed_at": "2026-12-03T12:00:45Z",
+      "observed_at": "2026-12-03T12:15:45Z",
       "source_ids": [
         "themis-notes-readme",
         "themis-notes-state",

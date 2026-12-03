@@ -1,82 +1,82 @@
 {
-  "schema_version": 1,
+  "activity": [],
+  "agent": {
+    "last_reasoned_at": null,
+    "mode": "observation-only",
+    "next_check_minutes": 15,
+    "state": "watching",
+    "summary": "Checked three public endpoints."
+  },
+  "availability": {
+    "cloud_observed_at": "2026-12-03T11:57:36Z",
+    "local_observed_at": null,
+    "local_requires_laptop": true
+  },
+  "findings": [],
+  "generated_at": "2026-12-03T11:57:36Z",
   "project": {
     "id": "themis",
     "name": "Themis"
   },
-  "generated_at": "2026-12-03T11:38:43Z",
-  "agent": {
-    "state": "watching",
-    "mode": "observation-only",
-    "summary": "Checked three public endpoints.",
-    "last_reasoned_at": null,
-    "next_check_minutes": 15
+  "reasoning": {
+    "last_run_at": null,
+    "provider": "codex-chatgpt",
+    "state": "idle",
+    "steps": [],
+    "summary": ""
   },
+  "schema_version": 1,
+  "sources": [
+    {
+      "facts": {
+        "latency_ms": 898,
+        "status_code": 200
+      },
+      "id": "themis-homepage",
+      "kind": "http",
+      "label": "Public homepage",
+      "observed_at": "2026-12-03T11:57:34Z",
+      "scope": "cloud",
+      "state": "healthy",
+      "url": "https://themis.apexflo.ai/"
+    },
+    {
+      "facts": {
+        "latency_ms": 728,
+        "status_code": 200
+      },
+      "id": "themis-health",
+      "kind": "http",
+      "label": "Public health endpoint",
+      "observed_at": "2026-12-03T11:57:35Z",
+      "scope": "cloud",
+      "state": "healthy",
+      "url": "https://themis.apexflo.ai/api/v2/health"
+    },
+    {
+      "facts": {
+        "latency_ms": 755,
+        "status_code": 401
+      },
+      "id": "themis-ready",
+      "kind": "http",
+      "label": "Readiness endpoint",
+      "observed_at": "2026-12-03T11:57:36Z",
+      "scope": "cloud",
+      "state": "auth-required",
+      "url": "https://themis.apexflo.ai/api/v2/ready"
+    }
+  ],
   "watches": {
     "health": {
-      "state": "watching",
-      "observed_at": "2026-12-03T11:38:43Z",
-      "summary": "2 responding, 1 requiring authentication, 0 returning errors, 0 unavailable.",
+      "observed_at": "2026-12-03T11:57:36Z",
       "source_ids": [
         "themis-homepage",
         "themis-health",
         "themis-ready"
-      ]
+      ],
+      "state": "watching",
+      "summary": "2 responding, 1 requiring authentication, 0 returning errors, 0 unavailable."
     }
-  },
-  "sources": [
-    {
-      "id": "themis-homepage",
-      "scope": "cloud",
-      "label": "Public homepage",
-      "kind": "http",
-      "url": "https://themis.apexflo.ai/",
-      "state": "healthy",
-      "facts": {
-        "status_code": 200,
-        "latency_ms": 463
-      },
-      "observed_at": "2026-12-03T11:38:41Z"
-    },
-    {
-      "id": "themis-health",
-      "scope": "cloud",
-      "label": "Public health endpoint",
-      "kind": "http",
-      "url": "https://themis.apexflo.ai/api/v2/health",
-      "state": "healthy",
-      "facts": {
-        "status_code": 200,
-        "latency_ms": 790
-      },
-      "observed_at": "2026-12-03T11:38:42Z"
-    },
-    {
-      "id": "themis-ready",
-      "scope": "cloud",
-      "label": "Readiness endpoint",
-      "kind": "http",
-      "url": "https://themis.apexflo.ai/api/v2/ready",
-      "state": "auth-required",
-      "facts": {
-        "status_code": 401,
-        "latency_ms": 286
-      },
-      "observed_at": "2026-12-03T11:38:43Z"
-    }
-  ],
-  "findings": [],
-  "activity": [],
-  "reasoning": {
-    "state": "idle",
-    "provider": "codex-chatgpt",
-    "last_run_at": null,
-    "summary": "",
-    "steps": []
-  },
-  "availability": {
-    "local_observed_at": null,
-    "cloud_observed_at": "2026-12-03T11:38:43Z",
-    "local_requires_laptop": true
   }
 }

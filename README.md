@@ -30,14 +30,17 @@ credentials and raw private material are excluded from the published artifact.
 
 ## Visual mockups
 
-**Latest:** [The clubhouse — classic color revision](.impeccable/mocks/04-clubhouse-classic.png).
-Closer to the user's early BAYC reference: black/white interface, colorful inked
-room, muted teal/burgundy/amber/plum, and a calmer member-and-monitoring layout.
-The [exact edit prompt](.impeccable/mocks/04-clubhouse-classic.json) is saved beside it.
+**Latest:** [Themis — clean portrait direction](.impeccable/mocks/05-clean-portrait.png).
+A fresh sparse composition: one original ape portrait, black space, clear project
+name, and three plain watch rows. The [exact generation prompt](.impeccable/mocks/05-clean-portrait.json)
+is saved beside it. The prior room-based revision was rejected as sloppy/cluttered.
+
+Earlier comparison material:
 
 1. [The clubhouse](.impeccable/mocks/01-clubhouse.png): immersive room with a mission ledger.
 2. [The watch desk](.impeccable/mocks/02-watch-desk.png): prominent ape portrait beside the watch areas.
 3. [The noticeboard](.impeccable/mocks/03-noticeboard.png): three evidence sheets and a member card.
+4. [Classic color revision](.impeccable/mocks/04-clubhouse-classic.png): rejected room-based direction.
 
 These are built-in image-generation previews, not screenshots of a running service.
 Dates and interface samples in the artwork are illustrative. The implementation

@@ -1,31 +1,30 @@
 # Watch Club visual direction
 
-Status: palette refined toward the user's early BAYC reference. The revised
-clubhouse is the working composition for review; no mockup has been locked for code.
+Status: the user rejected the room-based revision as sloppy and cluttered. The
+current candidate is `.impeccable/mocks/05-clean-portrait.png`; no mockup is approved.
 
 ## World
 
-An illustrated after-hours clubhouse for people building things. Original ape
-characters, weathered member ephemera, a working noticeboard, and equipment with a
-sense of history. The user's BAYC reference supplies the club feeling, immersive
-illustration, black page frame, and bold slanted display typography. Do not copy its
-characters, yacht-club interior, skull identity, or existing artwork.
+A sparse collectible-ape club. One original ape portrait is the visual center.
+Generous black space, precise alignment, one clear project name, and plain watch
+rows make the first page easy to scan. The BAYC reference supplies the black frame,
+confident italic wordmark, and flat-color portrait language. Original characters
+and artwork remain required.
 
 ## System
 
-- Ground: true black #000000. Quiet elevated surfaces: neutral charcoal #171717.
-- Primary text: warm white #f5f2e9. Secondary text: neutral gray #bcbcbc.
-- Interface controls are primarily white outlines and text on black. Thin gray
-  rules organize the ledger. Keep navigation small relative to the illustration.
-- Illustration palette: dusty teal #6eaaa6, faded burgundy #86484d, amber #c18b4c,
-  plum #69536d, chestnut #6d4434. Color belongs mainly to the original hand-inked
-  room and flat-color member portrait, with restrained semantic status cues.
-- Remove the initial acid-yellow interface accent and olive military dominance.
+- Ground: near black #050505. Primary text: warm white #f7f5ee. Secondary: neutral gray.
+- One flat powder-blue #afcbd7 field belongs to the ape portrait. Interface controls
+  use restrained white outlines on black. Keep the page open and unboxed.
+- The ape uses clean cartoon contours, flat colors, and simple shading. The new
+  character has silver-gray fur, a sand muzzle, half-lidded eyes, and a black shirt.
+- Remove the illustrated room, props, vintage textures, decorative badges, repeated
+  portrait, oversized repeated headings, and competing monitoring panels.
 - Healthy, warning, unknown, and disconnected are named states; color alone is
   insufficient. Decorative illustration colors do not establish operational state.
-- Display: large condensed italic capitals. Reading: clear sans serif. Observations:
-  restrained monospace timestamps and tabular figures.
-- Original hand-drawn ape and environment illustrations are the primary imagery.
+- Display: one confident italic project heading and compact wordmark. Navigation,
+  descriptions, and watch rows use clear regular sans serif with a restrained scale.
+- A single original ape portrait is the only illustration in the initial viewport.
   All core UI text and controls become semantic HTML during implementation.
 - Motion: deliberate, slow environmental movement. A task-specific ape state changes
   only when the watcher has corresponding real activity. Respect reduced motion.
@@ -36,20 +35,17 @@ Operate mode. First prove that one Themis ape covers progress/blockers, engineer
 and live product health. Give the ape one dominant visual moment; keep evidence and
 controls readable and quiet. Provide an obvious last-observed time and source state.
 
-The three mockups vary composition, not the brand world:
-
-1. The clubhouse: a panoramic illustrated room over a compact mission ledger.
-2. The watch desk: a large ape portrait/desk beside a dense, readable mission board.
-3. The noticeboard: a project evidence wall with the ape occupying its own member card.
+The first viewport has a small header, two-column project introduction and portrait,
+three plain watch rows, one Open Themis control, and a quiet recent-activity region.
+Project details, evidence, and deeper findings belong behind Open Themis or Activity;
+their functionality is retained without filling the landing view.
 
 ## Current revision
 
-`.impeccable/mocks/04-clubhouse-classic.png` uses the clubhouse as its working base.
-It adopts generous black gutters, a quieter white italic masthead, an original
-colorful room, and a clean editorial monitoring region below. Themis wears a faded
-burgundy overshirt while retaining the original beanie, headphones, and sleepy face.
-The user asked for colors closer to the authentic BAYC reference; this is the visual
-interpretation for review. Initial variants remain available as comparison material.
+`.impeccable/mocks/05-clean-portrait.png` is a fresh composition, generated without
+using the rejected room image as a reference. It is a design preview, with Setup
+states and an honest empty activity log. The prior images remain historical
+comparison material; 04 was explicitly rejected and must not guide implementation.
 
 ## Craft disciplines
 

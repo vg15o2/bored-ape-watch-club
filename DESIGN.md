@@ -1,7 +1,7 @@
 # Watch Club visual direction
 
-Status: the user rejected the room-based revision as sloppy and cluttered. The
-current candidate is `.impeccable/mocks/05-clean-portrait.png`; no mockup is approved.
+Status: the user accepted the clean composition and requested background-free,
+cropped apes. `.impeccable/mocks/06-clean-cutout.png` applies that precise revision.
 
 ## World
 
@@ -14,8 +14,9 @@ and artwork remain required.
 ## System
 
 - Ground: near black #050505. Primary text: warm white #f7f5ee. Secondary: neutral gray.
-- One flat powder-blue #afcbd7 field belongs to the ape portrait. Interface controls
-  use restrained white outlines on black. Keep the page open and unboxed.
+- Apes are cropped head-and-shoulders cutouts with transparent backgrounds, placed
+  directly on the black page. No colored portrait rectangle or surrounding frame.
+  Interface controls use restrained white outlines on black. Keep the page unboxed.
 - The ape uses clean cartoon contours, flat colors, and simple shading. The new
   character has silver-gray fur, a sand muzzle, half-lidded eyes, and a black shirt.
 - Remove the illustrated room, props, vintage textures, decorative badges, repeated
@@ -42,10 +43,16 @@ their functionality is retained without filling the landing view.
 
 ## Current revision
 
-`.impeccable/mocks/05-clean-portrait.png` is a fresh composition, generated without
-using the rejected room image as a reference. It is a design preview, with Setup
-states and an honest empty activity log. The prior images remain historical
-comparison material; 04 was explicitly rejected and must not guide implementation.
+`.impeccable/mocks/06-clean-cutout.png` preserves the accepted sparse composition
+and removes only the blue portrait backdrop. It is a design preview, with Setup
+states and an honest empty activity log. `assets/images/themis-cutout.png` is the
+separate RGBA cutout for implementation; its transparent corners and nonempty opaque
+character were verified. The prior images remain historical comparison material;
+04 was explicitly rejected and must not guide implementation.
+
+The user supplied a ZIP containing 18 favorite ape references. Originals are
+unpacked into the ignored local reference folder for inspection. No character from
+that collection has been assigned to Themis yet.
 
 ## Craft disciplines
 

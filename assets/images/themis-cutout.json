@@ -1,0 +1,8 @@
+{
+  "name": "Themis transparent cutout",
+  "image": "assets/images/themis-cutout.png",
+  "prompt": "Extract ONLY the original ape head-and-shoulders character from the supplied website mockup as a clean transparent PNG cutout. Preserve the exact existing character: silver-gray fur, sand-colored elongated muzzle, half-lidded bored eyes and raised eyebrow, black t-shirt, no hat or accessories. Preserve pose, expression, drawing style, body proportions, clean black outlines, and the same straight lower bust crop. Remove the entire blue background and all website content and text. Every pixel outside the ape silhouette must be genuinely transparent, including around the hair and ears. Preserve the opaque gray fur, tan face and ears, black shirt and black contour strokes; do not erase dark parts of the character. Center the single cutout on a square transparent canvas with a small safety margin around head and ears. No colored backdrop, no white backdrop, no checkerboard painted into the image, no shadow, border, halo, logo, captions, or redesign.",
+  "generator": "image_gen built-in",
+  "transparent_background": true,
+  "source": ".impeccable/mocks/05-clean-portrait.png"
+}

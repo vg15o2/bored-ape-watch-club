@@ -1,0 +1,10 @@
+{
+  "name": "Themis — clean layout with cropped ape",
+  "image": ".impeccable/mocks/06-clean-cutout.png",
+  "prompt": "Edit the supplied website mockup with ONE surgical change: remove the powder-blue rectangular background behind the ape on the right. Replace that blue area with the exact same near-black as the surrounding page, so the ape appears as a freestanding head-and-shoulders cutout directly on the page. Remove all four visible edges of the blue rectangle. Preserve the ape's existing silver-gray fur, warm sand muzzle, half-lidded eyes, plain black shirt, expression, pose, contour, scale, position, and straight lower bust crop. Preserve every UI element exactly: the BORED APE WATCH CLUB wordmark, navigation, THEMIS title, subtitle, three watch rows and Setup labels, Open Themis button, activity section, spacing, alignment, font sizes, page dimensions, and empty black space. Do not redesign anything or change any text. The full webpage remains opaque near-black; only the colored portrait backdrop disappears. No checkerboard, halo, border, panel, glow, new shadow, new props, or additional elements.",
+  "generator": "image_gen built-in",
+  "approved": true,
+  "approval_basis": "User approved the clean layout and requested removal of the ape backdrop; this revision applies that precise change.",
+  "edit_target": ".impeccable/mocks/05-clean-portrait.png",
+  "stage": "design preview"
+}

@@ -51,6 +51,8 @@ changes, historical release receipts, and current live health are different clai
 Working name: Bored Ape Watch Club. User-provided visual reference:
 https://og.boredapeyachtclub.com/#/home . Apes represent agents; later, named ape
 avatars will represent organisation members. Use original characters and artwork.
+The user accepted the sparse portrait layout and requested background-free cropped
+apes. A supplied collection of favorite ape images informs subsequent characters.
 
 ## Evidence on Hand
 

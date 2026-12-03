@@ -30,6 +30,11 @@ credentials and raw private material are excluded from the published artifact.
 
 ## Visual mockups
 
+**Latest:** [The clubhouse — classic color revision](.impeccable/mocks/04-clubhouse-classic.png).
+Closer to the user's early BAYC reference: black/white interface, colorful inked
+room, muted teal/burgundy/amber/plum, and a calmer member-and-monitoring layout.
+The [exact edit prompt](.impeccable/mocks/04-clubhouse-classic.json) is saved beside it.
+
 1. [The clubhouse](.impeccable/mocks/01-clubhouse.png): immersive room with a mission ledger.
 2. [The watch desk](.impeccable/mocks/02-watch-desk.png): prominent ape portrait beside the watch areas.
 3. [The noticeboard](.impeccable/mocks/03-noticeboard.png): three evidence sheets and a member card.

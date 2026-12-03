@@ -1,6 +1,7 @@
 # Watch Club visual direction
 
-Status: direction for mockups; composition awaits the user's selection.
+Status: palette refined toward the user's early BAYC reference. The revised
+clubhouse is the working composition for review; no mockup has been locked for code.
 
 ## World
 
@@ -12,11 +13,16 @@ characters, yacht-club interior, skull identity, or existing artwork.
 
 ## System
 
-- Ground: near-black ink #11120f. Panels: charcoal #20231d.
-- Paper/ink: warm ivory #f3efdf, secondary text #b6baaa.
-- Brand accent: acid yellow #d5ed50; rust/coral #df795c for attention.
+- Ground: true black #000000. Quiet elevated surfaces: neutral charcoal #171717.
+- Primary text: warm white #f5f2e9. Secondary text: neutral gray #bcbcbc.
+- Interface controls are primarily white outlines and text on black. Thin gray
+  rules organize the ledger. Keep navigation small relative to the illustration.
+- Illustration palette: dusty teal #6eaaa6, faded burgundy #86484d, amber #c18b4c,
+  plum #69536d, chestnut #6d4434. Color belongs mainly to the original hand-inked
+  room and flat-color member portrait, with restrained semantic status cues.
+- Remove the initial acid-yellow interface accent and olive military dominance.
 - Healthy, warning, unknown, and disconnected are named states; color alone is
-  insufficient. Yellow is a brand accent rather than a universal health indicator.
+  insufficient. Decorative illustration colors do not establish operational state.
 - Display: large condensed italic capitals. Reading: clear sans serif. Observations:
   restrained monospace timestamps and tabular figures.
 - Original hand-drawn ape and environment illustrations are the primary imagery.
@@ -35,6 +41,15 @@ The three mockups vary composition, not the brand world:
 1. The clubhouse: a panoramic illustrated room over a compact mission ledger.
 2. The watch desk: a large ape portrait/desk beside a dense, readable mission board.
 3. The noticeboard: a project evidence wall with the ape occupying its own member card.
+
+## Current revision
+
+`.impeccable/mocks/04-clubhouse-classic.png` uses the clubhouse as its working base.
+It adopts generous black gutters, a quieter white italic masthead, an original
+colorful room, and a clean editorial monitoring region below. Themis wears a faded
+burgundy overshirt while retaining the original beanie, headphones, and sleepy face.
+The user asked for colors closer to the authentic BAYC reference; this is the visual
+interpretation for review. Initial variants remain available as comparison material.
 
 ## Craft disciplines
 

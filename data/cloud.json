@@ -8,12 +8,12 @@
     "summary": "Checked three public endpoints."
   },
   "availability": {
-    "cloud_observed_at": "2026-12-03T11:58:16Z",
+    "cloud_observed_at": "2026-12-03T12:01:24Z",
     "local_observed_at": null,
     "local_requires_laptop": true
   },
   "findings": [],
-  "generated_at": "2026-12-03T11:58:16Z",
+  "generated_at": "2026-12-03T12:01:24Z",
   "project": {
     "id": "themis",
     "name": "Themis"
@@ -29,39 +29,39 @@
   "sources": [
     {
       "facts": {
-        "latency_ms": 778,
+        "latency_ms": 730,
         "status_code": 200
       },
       "id": "themis-homepage",
       "kind": "http",
       "label": "Public homepage",
-      "observed_at": "2026-12-03T11:58:14Z",
+      "observed_at": "2026-12-03T12:01:22Z",
       "scope": "cloud",
       "state": "healthy",
       "url": "https://themis.apexflo.ai/"
     },
     {
       "facts": {
-        "latency_ms": 699,
+        "latency_ms": 834,
         "status_code": 200
       },
       "id": "themis-health",
       "kind": "http",
       "label": "Public health endpoint",
-      "observed_at": "2026-12-03T11:58:15Z",
+      "observed_at": "2026-12-03T12:01:23Z",
       "scope": "cloud",
       "state": "healthy",
       "url": "https://themis.apexflo.ai/api/v2/health"
     },
     {
       "facts": {
-        "latency_ms": 701,
+        "latency_ms": 644,
         "status_code": 401
       },
       "id": "themis-ready",
       "kind": "http",
       "label": "Readiness endpoint",
-      "observed_at": "2026-12-03T11:58:16Z",
+      "observed_at": "2026-12-03T12:01:24Z",
       "scope": "cloud",
       "state": "auth-required",
       "url": "https://themis.apexflo.ai/api/v2/ready"
@@ -69,7 +69,7 @@
   ],
   "watches": {
     "health": {
-      "observed_at": "2026-12-03T11:58:16Z",
+      "observed_at": "2026-12-03T12:01:24Z",
       "source_ids": [
         "themis-homepage",
         "themis-health",

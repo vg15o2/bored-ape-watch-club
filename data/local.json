@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "project": {
+    "id": "themis",
+    "name": "Themis"
+  },
+  "generated_at": "2026-12-03T11:38:57Z",
+  "agent": {
+    "state": "watching",
+    "mode": "observation-and-analysis",
+    "summary": "Checked local project notes, engineering sources and public endpoints.",
+    "last_reasoned_at": "2026-12-03T11:38:44Z",
+    "next_check_minutes": 15
+  },
+  "watches": {
+    "progress": {
+      "state": "watching",
+      "observed_at": "2026-12-03T11:38:41Z",
+      "summary": "Observed 4 of 4 project notes.",
+      "source_ids": [
+        "themis-notes-readme",
+        "themis-notes-state",
+        "themis-notes-decisions",
+        "themis-notes-experiments"
+      ]
+    },
+    "engineering": {
+      "state": "watching",
+      "observed_at": "2026-12-03T11:38:43Z",
+      "summary": "Observed 5 of 5 registered engineering sources.",
+      "source_ids": [
+        "themis",
+        "themis-corpus-repair",
+        "themis-corpus-repair-work",
+        "themis-apex",
+        "themis-forge"
+      ]
+    },
+    "health": {
+      "state": "watching",
+      "observed_at": "2026-12-03T11:38:44Z",
+      "summary": "2 responding, 1 requiring authentication, 0 returning errors, 0 unavailable.",
+      "source_ids": [
+        "themis-homepage",
+        "themis-health",
+        "themis-ready"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "themis-notes-readme",
+      "scope": "local",
+      "label": "Monitor guide",
+      "kind": "notes",
+      "state": "watching",
+      "facts": {
+        "headings": [
+          "Themis engineering monitor",
+          "Five registered source locations"
+        ],
+        "historical_headings": [],
+        "sha256": "0d99b363a51c559727c7e27393aa88bf1165d94fabbff040c3084fe2d4a36879",
+        "modified_at": "2026-10-26T10:51:18Z"
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis-notes-state",
+      "scope": "local",
+      "label": "Project state",
+      "kind": "notes",
+      "state": "watching",
+      "facts": {
+        "headings": [
+          "Project state and dependency-aware roadmap",
+          "Dependency order and next priority",
+          "Evidence registry"
+        ],
+        "historical_headings": [],
+        "sha256": "4fc03fc9613c6962f54f830987c6d03558dce4070441af32e1e4b9cccfcc0928",
+        "modified_at": "2026-12-03T11:09:59Z",
+        "progress_entries": [
+          {
+            "workstream": "Bombay semantic",
+            "status": "running",
+            "event_date": "2026-12-03"
+          },
+          {
+            "workstream": "Bombay summaries",
+            "status": "complete",
+            "event_date": "2026-12-03"
+          },
+          {
+            "workstream": "Karnataka semantic",
+            "status": "running",
+            "event_date": "2026-12-02"
+          },
+          {
+            "workstream": "Telangana",
+            "status": "verified",
+            "event_date": "2026-12-02"
+          },
+          {
+            "workstream": "Andhra Pradesh",
+            "status": "verified",
+            "event_date": "2026-12-02"
+          }
+        ]
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis-notes-decisions",
+      "scope": "local",
+      "label": "Project decisions",
+      "kind": "notes",
+      "state": "watching",
+      "facts": {
+        "headings": [
+          "Append-only decisions and open questions",
+          "Finish Bombay through reviewed full-source native resolution and exact final reconciliation"
+        ],
+        "historical_headings": [
+          {
+            "heading": "Finish Bombay through reviewed full-source native resolution and exact final reconciliation",
+            "date": "2026-12-03"
+          }
+        ],
+        "sha256": "0de75cde15b38e5d452c44fd6454995a0999441107aa78ce57faedafb8009528",
+        "modified_at": "2026-12-03T11:09:59Z"
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis-notes-experiments",
+      "scope": "local",
+      "label": "Project experiments",
+      "kind": "notes",
+      "state": "watching",
+      "facts": {
+        "headings": [
+          "Experiment and evaluation index",
+          "Karnataka grouped refills: continuity verified, net speedup unproven",
+          "Karnataka final-two repair, source limitation and complete canonical reconciliation",
+          "Actual full TS/AP live publication verified",
+          "Karnataka pilot execution and full CPU kickoff",
+          "Complete Bombay inventory, native provenance and independently restored final checkpoint"
+        ],
+        "historical_headings": [
+          {
+            "heading": "Karnataka grouped refills: continuity verified, net speedup unproven",
+            "date": "2026-12-01"
+          },
+          {
+            "heading": "Karnataka final-two repair, source limitation and complete canonical reconciliation",
+            "date": "2026-12-02"
+          },
+          {
+            "heading": "Actual full TS/AP live publication verified",
+            "date": "2026-12-02"
+          },
+          {
+            "heading": "Karnataka pilot execution and full CPU kickoff",
+            "date": "2026-12-03"
+          },
+          {
+            "heading": "Complete Bombay inventory, native provenance and independently restored final checkpoint",
+            "date": "2026-12-03"
+          }
+        ],
+        "sha256": "7d3d962ea88fe991eca302189f7ddec09f61e3791282a514d9c6312adc75bb95",
+        "modified_at": "2026-12-03T11:09:59Z"
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis",
+      "scope": "local",
+      "label": "Themis lineage",
+      "kind": "git",
+      "state": "watching",
+      "facts": {
+        "branch": "withheld",
+        "head": "b74a4b89ee0b31a38c77ddb24635fba1404d39d0",
+        "status_count": 125,
+        "committed_at": "2026-08-12T10:18:27Z"
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis-corpus-repair",
+      "scope": "local",
+      "label": "Themis corpus operators",
+      "kind": "git",
+      "state": "watching",
+      "facts": {
+        "branch": "main",
+        "head": "efc81c9745b20d91539988ed32f8dd6790441c03",
+        "status_count": 57,
+        "committed_at": "2026-10-08T17:01:24Z"
+      },
+      "observed_at": "2026-12-03T11:38:41Z"
+    },
+    {
+      "id": "themis-corpus-repair-work",
+      "scope": "local",
+      "label": "Themis staged artifact workspace",
+      "kind": "staging",
+      "state": "watching",
+      "facts": {
+        "file_count": 267716,
+        "directory_count": 99315
+      },
+      "observed_at": "2026-12-03T11:38:43Z"
+    },
+    {
+      "id": "themis-apex",
+      "scope": "local",
+      "label": "Themis Apex application snapshot",
+      "kind": "git",
+      "state": "watching",
+      "facts": {
+        "branch": "withheld",
+        "head": "941ebaca2a8520f41d5f83a4c20f6b45e755397d",
+        "status_count": 0,
+        "committed_at": "2026-11-18T23:08:18Z"
+      },
+      "observed_at": "2026-12-03T11:38:43Z"
+    },
+    {
+      "id": "themis-forge",
+      "scope": "local",
+      "label": "Themis Forge evaluation",
+      "kind": "git",
+      "state": "watching",
+      "facts": {
+        "branch": "main",
+        "head": "576a2f6c1de0c847023a17eede45818b0e222ead",
+        "status_count": 541,
+        "committed_at": "2026-09-17T08:38:22Z"
+      },
+      "observed_at": "2026-12-03T11:38:43Z"
+    },
+    {
+      "id": "themis-homepage",
+      "scope": "local",
+      "label": "Public homepage",
+      "kind": "http",
+      "url": "https://themis.apexflo.ai/",
+      "state": "healthy",
+      "facts": {
+        "status_code": 200,
+        "latency_ms": 566
+      },
+      "observed_at": "2026-12-03T11:38:43Z"
+    },
+    {
+      "id": "themis-health",
+      "scope": "local",
+      "label": "Public health endpoint",
+      "kind": "http",
+      "url": "https://themis.apexflo.ai/api/v2/health",
+      "state": "healthy",
+      "facts": {
+        "status_code": 200,
+        "latency_ms": 673
+      },
+      "observed_at": "2026-12-03T11:38:44Z"
+    },
+    {
+      "id": "themis-ready",
+      "scope": "local",
+      "label": "Readiness endpoint",
+      "kind": "http",
+      "url": "https://themis.apexflo.ai/api/v2/ready",
+      "state": "auth-required",
+      "facts": {
+        "status_code": 401,
+        "latency_ms": 204
+      },
+      "observed_at": "2026-12-03T11:38:44Z"
+    }
+  ],
+  "findings": [
+    {
+      "category": "progress",
+      "detail": "The notes record Bombay semantic as running on 2026-12-03, Bombay summaries as complete on 2026-12-03, Karnataka semantic as running on 2026-12-02, Telangana as verified on 2026-12-02. Current serving status requires independent evidence.",
+      "evidence": [
+        "themis-notes-state"
+      ],
+      "first_seen_at": "2026-12-03T11:27:40Z",
+      "id": "codex-dated-note-evidence-themis-notes-state",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Project state: Dated project statement recorded",
+      "evidence_state": "current"
+    },
+    {
+      "category": "health",
+      "detail": "The public endpoint returned HTTP 401.",
+      "evidence": [
+        "themis-ready"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-endpoint-auth-required-themis-ready",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Readiness endpoint: Requires authentication",
+      "evidence_state": "current"
+    },
+    {
+      "category": "health",
+      "detail": "The public endpoint returned HTTP 200.",
+      "evidence": [
+        "themis-health"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-endpoint-responding-themis-health",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Public health endpoint: Responded to a public check",
+      "evidence_state": "current"
+    },
+    {
+      "category": "health",
+      "detail": "The public endpoint returned HTTP 200.",
+      "evidence": [
+        "themis-homepage"
+      ],
+      "first_seen_at": "2026-12-03T11:27:40Z",
+      "id": "codex-endpoint-responding-themis-homepage",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Public homepage: Responded to a public check",
+      "evidence_state": "current"
+    },
+    {
+      "category": "engineering",
+      "detail": "The local staging workspace contains 267716 files.",
+      "evidence": [
+        "themis-corpus-repair-work"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-staged-inventory-themis-corpus-repair-work",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Themis staged artifact workspace: Staged artifacts inventoried",
+      "evidence_state": "current"
+    },
+    {
+      "category": "engineering",
+      "detail": "Git status counted 541 changed or untracked entries in this checkout.",
+      "evidence": [
+        "themis-forge"
+      ],
+      "first_seen_at": "2026-12-03T11:38:57Z",
+      "id": "codex-worktree-changes-themis-forge",
+      "last_seen_at": "2026-12-03T11:38:57Z",
+      "next_action": "Review the local worktree changes.",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Themis Forge evaluation: Local worktree changes observed",
+      "evidence_state": "current"
+    },
+    {
+      "category": "progress",
+      "detail": "There is no fresh approved dated statement from this note in the current observations.",
+      "evidence": [
+        "themis-notes-state"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-progress-evidence-limited-themis-notes-state",
+      "last_seen_at": "2026-12-03T11:27:40Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "attention",
+      "status": "resolved",
+      "title": "Project state: Dated note evidence limited",
+      "evidence_state": "historical"
+    },
+    {
+      "category": "engineering",
+      "detail": "Git status counted 57 changed or untracked entries in this checkout.",
+      "evidence": [
+        "themis-corpus-repair"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-worktree-changes-themis-corpus-repair",
+      "last_seen_at": "2026-12-03T11:27:40Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Themis corpus operators: Local worktree changes observed",
+      "evidence_state": "historical"
+    },
+    {
+      "category": "progress",
+      "detail": "The notes record \u201cKarnataka pilot execution and full CPU kickoff\u201d on 2026-12-03. This is historical note evidence.",
+      "evidence": [
+        "themis-notes-experiments"
+      ],
+      "first_seen_at": "2026-12-03T11:13:15Z",
+      "id": "codex-dated-note-evidence-themis-notes-experiments",
+      "last_seen_at": "2026-12-03T11:13:15Z",
+      "next_action": "",
+      "origin": "codex",
+      "severity": "info",
+      "status": "open",
+      "title": "Project experiments: Dated project statement recorded",
+      "evidence_state": "historical"
+    }
+  ],
+  "activity": [
+    {
+      "id": "local-finding-activity-12",
+      "at": "2026-12-03T11:38:57Z",
+      "kind": "finding-updated",
+      "message": "Themis staged artifact workspace: Staged artifacts inventoried"
+    },
+    {
+      "id": "local-finding-activity-11",
+      "at": "2026-12-03T11:38:57Z",
+      "kind": "finding-opened",
+      "message": "Themis Forge evaluation: Local worktree changes observed"
+    },
+    {
+      "id": "local-finding-activity-10",
+      "at": "2026-12-03T11:27:40Z",
+      "kind": "finding-updated",
+      "message": "Themis staged artifact workspace: Staged artifacts inventoried"
+    },
+    {
+      "id": "local-finding-activity-9",
+      "at": "2026-12-03T11:27:40Z",
+      "kind": "finding-opened",
+      "message": "Public homepage: Responded to a public check"
+    },
+    {
+      "id": "local-finding-activity-8",
+      "at": "2026-12-03T11:27:40Z",
+      "kind": "finding-opened",
+      "message": "Project state: Dated project statement recorded"
+    },
+    {
+      "id": "local-finding-activity-7",
+      "at": "2026-12-03T11:27:40Z",
+      "kind": "finding-resolved",
+      "message": "Project state: Dated note evidence limited"
+    },
+    {
+      "id": "local-finding-activity-6",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Themis staged artifact workspace: Staged artifacts inventoried"
+    },
+    {
+      "id": "local-finding-activity-5",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Themis corpus operators: Local worktree changes observed"
+    },
+    {
+      "id": "local-finding-activity-4",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Project state: Dated note evidence limited"
+    },
+    {
+      "id": "local-finding-activity-3",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Project experiments: Dated project statement recorded"
+    },
+    {
+      "id": "local-finding-activity-2",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Readiness endpoint: Requires authentication"
+    },
+    {
+      "id": "local-finding-activity-1",
+      "at": "2026-12-03T11:13:15Z",
+      "kind": "finding-opened",
+      "message": "Public health endpoint: Responded to a public check"
+    }
+  ],
+  "reasoning": {
+    "state": "ready",
+    "provider": "codex-chatgpt",
+    "last_run_at": "2026-12-03T11:38:44Z",
+    "summary": "Reviewed 12 sources and recorded 6 evidence-linked findings.",
+    "steps": []
+  },
+  "availability": {
+    "local_observed_at": "2026-12-03T11:38:44Z",
+    "cloud_observed_at": null,
+    "local_requires_laptop": true
+  }
+}

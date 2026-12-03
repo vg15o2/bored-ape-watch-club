@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["phase", "inspections", "reviewed_source_ids", "findings"],
+  "properties": {
+    "phase": { "type": "string", "enum": ["inspect", "report"] },
+    "inspections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "reason"],
+        "properties": {
+          "source_id": { "type": "string" },
+          "reason": {
+            "type": "string",
+            "enum": ["confirm-status", "check-change", "check-missing-evidence"]
+          }
+        }
+      }
+    },
+    "reviewed_source_ids": { "type": "array", "items": { "type": "string" } },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "source_id", "next_action"],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "endpoint-responding", "endpoint-auth-required", "endpoint-error",
+              "endpoint-unavailable", "dated-note-evidence", "progress-evidence-limited",
+              "worktree-changes", "staged-inventory", "engineering-evidence-unavailable"
+            ]
+          },
+          "source_id": { "type": "string" },
+          "next_action": {
+            "type": "string",
+            "enum": ["", "check-next-probe", "review-notes", "review-worktree", "verify-serving"]
+          }
+        }
+      }
+    }
+  }
+}

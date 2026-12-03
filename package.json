@@ -1,0 +1,6 @@
+{
+  "name": "bored-ape-watch-club",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/report.test.mjs" }
+}

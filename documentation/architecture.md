@@ -8,9 +8,13 @@ can request named follow-up inspections, then produces evidence-linked findings.
 Persistent memory deduplicates findings and records changes. A small public JSON
 report feeds the GitHub Pages frontend.
 
-The analyst uses the existing local ChatGPT-authenticated Codex CLI. It does not
-copy account credentials to GitHub, create an API billing dependency, or change
-Themis production jobs. Observations continue if reasoning is unavailable.
+The analyst uses the existing local ChatGPT-authenticated Codex CLI. Trusted native
+account/global instructions remain applicable, as requested by the user's standing
+workflow; this is not a claim of a completely instruction-free model context.
+Its observation payload contains only bounded public facts, actual model tools are
+disabled, and the controller performs only named inspections. It does not copy
+credentials, create an API billing dependency, or change Themis production jobs.
+Observations continue if reasoning is unavailable.
 
 ## Data paths
 
@@ -65,8 +69,12 @@ Findings have stable `id`, `category` (`progress`, `engineering`, `health`), `se
 `origin` (`rule`, `codex`). Activity has `id`, `at`, `kind`, and `message`.
 
 Reasoning states are `idle`, `ready`, `unavailable`, or `limited`. A recorded
-investigation step has `tool: "inspect"`, `source_id`, and `reason`. Model text is
-interpretation; sources and observations remain separate evidence.
+investigation step has `tool: "inspect"`, `source_id`, and `reason`. The model selects
+finite classification/action codes and source IDs. Public summary, finding and
+inspection text comes from reviewed controller templates and validated facts;
+arbitrary native model prose remains private in receipts. Sources and observations
+remain separate evidence. An optional finding `evidence_state` labels current versus
+historical conclusions; omission alone does not establish resolution.
 
 ## Operating limits
 

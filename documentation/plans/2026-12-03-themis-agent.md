@@ -83,7 +83,7 @@ source evidence and activity. Relative URLs must work under the repository subpa
   timestamps expire after 45 minutes, and provider content stays text-only.
 - [ ] Implement semantic, keyboard-accessible page matching the approved composition:
   small masthead, large Themis title, three watch rows, transparent ape, Open Themis,
-  quiet activity region. Details use an accessible dialog with category selection;
+  quiet activity region. Details expand inline with category selection;
   no repeated illustrated scenes or dashboard clutter. No fabricated counts/statuses.
 - [ ] Load reports independently, preserve retained stale data on fetch errors,
   merge each watch/source by observed time, display timestamps and reasoning scope,

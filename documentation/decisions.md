@@ -14,3 +14,17 @@
   availability. Never imply the local agent continues when the laptop is off.
 - Keep architecture, decisions, run instructions, and a running work log under
   `documentation/`, plus bounded rotating runtime logs.
+
+## 2026-12-03 — Integration and review corrections
+
+- A real native investigation returned informational findings with empty optional
+  actions. Treat an inapplicable action explicitly rather than rejecting a whole
+  otherwise valid investigation.
+- Publish controller-rendered findings from finite model classifications and safe
+  source facts. Keep arbitrary model narrative and execution receipts private.
+- Retain the user's trusted native/global Codex defaults and existing sign-in;
+  disable actual analyst tools and constrain its observation payload instead of
+  copying credentials into a substitute account directory. Do not claim the
+  native account has an empty instruction context.
+- Retire conclusions using reviewed evidence and explicit supersession, preserve
+  historical claim dates, and retry transient analyst failures within the limits.

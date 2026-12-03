@@ -1,0 +1,2 @@
+# Optional browser verification only; production watcher uses the standard library.
+websockets==16.0

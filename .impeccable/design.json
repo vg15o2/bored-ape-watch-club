@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T11:42:34.469Z",
+  "title": "Design System: Bored Ape Watch Club",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Warm White",
+        "tonalRamp": [
+          "oklch(15% 0.0095 93.6)",
+          "oklch(26% 0.0095 93.6)",
+          "oklch(38% 0.0095 93.6)",
+          "oklch(49% 0.0095 93.6)",
+          "oklch(61% 0.0095 93.6)",
+          "oklch(72% 0.0095 93.6)",
+          "oklch(84% 0.0095 93.6)",
+          "oklch(95% 0.0095 93.6)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Near Black",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "tonalRamp": [
+          "oklch(15% 0.0072 97.4)",
+          "oklch(26% 0.0072 97.4)",
+          "oklch(38% 0.0072 97.4)",
+          "oklch(49% 0.0072 97.4)",
+          "oklch(61% 0.0072 97.4)",
+          "oklch(72% 0.0072 97.4)",
+          "oklch(84% 0.0072 97.4)",
+          "oklch(95% 0.0072 97.4)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Charcoal Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0052 106.7)",
+          "oklch(26% 0.0052 106.7)",
+          "oklch(38% 0.0052 106.7)",
+          "oklch(49% 0.0052 106.7)",
+          "oklch(61% 0.0052 106.7)",
+          "oklch(72% 0.0052 106.7)",
+          "oklch(84% 0.0052 106.7)",
+          "oklch(95% 0.0052 106.7)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Warm Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0238 90.8)",
+          "oklch(26% 0.0238 90.8)",
+          "oklch(38% 0.0238 90.8)",
+          "oklch(49% 0.0238 90.8)",
+          "oklch(61% 0.0238 90.8)",
+          "oklch(72% 0.0238 90.8)",
+          "oklch(84% 0.0238 90.8)",
+          "oklch(95% 0.0238 90.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Project Display",
+        "purpose": "The uppercase project heading."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The compact uppercase club identifier."
+      },
+      "action": {
+        "displayName": "Primary Action",
+        "purpose": "The italic action that opens the watch."
+      },
+      "lead": {
+        "displayName": "Project Introduction",
+        "purpose": "The one-line description of the watcher."
+      },
+      "headline": {
+        "displayName": "Section Heading",
+        "purpose": "Details and activity headings."
+      },
+      "title": {
+        "displayName": "Finding Title",
+        "purpose": "Titles for individual findings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Navigation, evidence, and activity text."
+      },
+      "label": {
+        "displayName": "Metadata",
+        "purpose": "Evidence labels, timestamps, and secondary controls."
+      },
+      "source-facts": {
+        "displayName": "Source Facts",
+        "purpose": "Wrapping monospace fact blocks in the source disclosure."
+      }
+    },
+    "motion": [
+      {
+        "name": "scroll",
+        "value": "smooth",
+        "purpose": "Scroll to page anchors and expanded details."
+      },
+      {
+        "name": "reduced-motion-scroll",
+        "value": "auto",
+        "purpose": "Use automatic scrolling when reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "650px"
+      },
+      {
+        "name": "compact",
+        "value": "900px"
+      },
+      {
+        "name": "wide",
+        "value": "1500px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Open Themis",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action opens all findings.",
+      "html": "<div class=\"ds-preview-button-primary\"><button class=\"ds-open\" type=\"button\" aria-expanded=\"false\">Open Themis</button></div>",
+      "css": ".ds-preview-button-primary { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-open { padding: .65rem 1.4rem; border: 1px solid var(--ink, #f7f5ee); background: transparent; cursor: pointer; font: italic 800 1.1rem/1.55 ClubDisplay, sans-serif; color: var(--ink, #f7f5ee); border-radius: 0; }\n.ds-open:hover { background: var(--ink, #f7f5ee); color: var(--canvas, #050505); }\n.ds-open:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+    },
+    {
+      "name": "Quiet Text Action",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Used for refresh and closing details.",
+      "html": "<div class=\"ds-preview-button-quiet\"><button class=\"ds-quiet\" type=\"button\">Refresh reports</button></div>",
+      "css": ".ds-preview-button-quiet { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-quiet { border: 0; background: transparent; padding: .35rem 0; color: var(--muted, #aaa9a4); font: 400 .875rem/1.55 ClubText, sans-serif; cursor: pointer; }\n.ds-quiet:hover { text-decoration: underline; }\n.ds-quiet:disabled { cursor: wait; opacity: .5; }\n.ds-quiet:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+    },
+    {
+      "name": "Watch Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "The two masthead destinations.",
+      "html": "<div class=\"ds-preview-navigation\"><nav class=\"ds-nav\" aria-label=\"Main navigation\"><a class=\"ds-nav-link\" href=\"#the-watch\">The watch</a><a class=\"ds-nav-link\" href=\"#activity\">Activity</a></nav></div>",
+      "css": ".ds-preview-navigation { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-nav { display: flex; gap: 3rem; }\n.ds-nav-link { text-decoration: none; color: var(--ink, #f7f5ee); text-underline-offset: .3em; }\n.ds-nav-link:hover { text-decoration: underline; }\n.ds-nav-link:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n@media (max-width: 900px) { .ds-nav { gap: 1.5rem; } }\n@media (max-width: 650px) { .ds-nav { gap: 1rem; font-size: .875rem; white-space: nowrap; } }"
+    },
+    {
+      "name": "Watch Row",
+      "kind": "button",
+      "refersTo": "watch-row",
+      "description": "Category and report state share one row.",
+      "html": "<div class=\"ds-preview-watch-row\"><button class=\"ds-watch-row\" type=\"button\"><span class=\"ds-watch-label\">Product health</span><span class=\"ds-watch-state\">Watching</span></button></div>",
+      "css": ".ds-preview-watch-row { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-watch-row { display: flex; justify-content: space-between; gap: 1.5rem; align-items: baseline; width: 100%; min-height: 2.45rem; padding: .25rem 0; border: 0; background: transparent; text-align: left; font-size: 1.1rem; font-family: ClubText, sans-serif; font-weight: 400; line-height: 1.55; cursor: pointer; color: var(--ink, #f7f5ee); }\n.ds-watch-state { color: var(--muted, #aaa9a4); font-size: .95rem; white-space: nowrap; }\n.ds-watch-row:hover .ds-watch-label { text-decoration: underline; text-underline-offset: .3em; }\n.ds-watch-row:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n@media (max-width: 900px) { .ds-watch-row { font-size: 1rem; gap: .8rem; } }\n@media (max-width: 650px) { .ds-watch-row { min-height: 2.5rem; } }"
+    },
+    {
+      "name": "Findings Filters",
+      "kind": "custom",
+      "refersTo": "filter",
+      "description": "The selected category has a warm underline.",
+      "html": "<div class=\"ds-preview-filter\"><div class=\"ds-filters\" role=\"group\" aria-label=\"Filter findings\"><button class=\"ds-filter\" type=\"button\" aria-pressed=\"true\">All</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Progress</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Engineering</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Health</button></div></div>",
+      "css": ".ds-preview-filter { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-filters { display: flex; gap: .8rem 1.5rem; flex-wrap: wrap; }\n.ds-filter { border: 0; border-bottom: 1px solid transparent; padding: .4rem 0; background: transparent; color: var(--muted, #aaa9a4); font: inherit; cursor: pointer; }\n.ds-filter[aria-pressed=\"true\"] { color: var(--ink, #f7f5ee); border-color: var(--ink, #f7f5ee); }\n.ds-filter:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+    },
+    {
+      "name": "Evidence Finding",
+      "kind": "custom",
+      "refersTo": "finding",
+      "description": "A ruled row with state, title, and evidence metadata.",
+      "html": "<div class=\"ds-preview-finding\"><article class=\"ds-finding\"><div class=\"ds-finding-meta\">Product health · Observation</div><h3 class=\"ds-finding-title\">Public homepage responded</h3><p class=\"ds-finding-copy\">The public endpoint returned HTTP 200.</p><p class=\"ds-finding-copy ds-finding-meta\">Evidence: Public homepage. Last recorded 7 min ago.</p></article></div>",
+      "css": ".ds-preview-finding { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-finding { padding-block: 1.5rem; border-top: 1px solid var(--line, #353532); }\n.ds-finding-title { font-size: 1.1rem; font-weight: 500; margin: .35rem 0; }\n.ds-finding-copy { max-width: 72ch; margin: .6rem 0; }\n.ds-finding-meta { color: var(--muted, #aaa9a4); font-size: .875rem; }\n.ds-finding.ds-historical { color: var(--muted, #aaa9a4); }"
+    },
+    {
+      "name": "Source Disclosure",
+      "kind": "custom",
+      "refersTo": "source-disclosure",
+      "description": "Native disclosure for source observations.",
+      "html": "<div class=\"ds-preview-source-disclosure\"><details><summary class=\"ds-source-summary\">Inspect source observations</summary><article class=\"ds-source\"><h3 class=\"ds-source-title\">Public homepage</h3><pre class=\"ds-source-facts\">{ \"status\": 200 }</pre></article></details></div>",
+      "css": ".ds-preview-source-disclosure { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-source-summary { cursor: pointer; padding-block: .5rem; }\n.ds-source-summary:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n.ds-source { padding-block: 1.25rem; border-top: 1px solid var(--line, #353532); }\n.ds-source-title { margin: 0 0 .3rem; font-size: 1rem; font-weight: 500; }\n.ds-source-facts { font: .875rem/1.6 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--muted, #aaa9a4); }"
+    },
+    {
+      "name": "Activity Row",
+      "kind": "custom",
+      "refersTo": "activity-time",
+      "description": "A plain message and a muted observation time.",
+      "html": "<div class=\"ds-preview-activity-time\"><div class=\"ds-activity\"><p class=\"ds-activity-message\">Public homepage: Responded to a public check</p><time class=\"ds-activity-time\">7 min ago</time></div></div>",
+      "css": ".ds-preview-activity-time { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-activity { display: flex; gap: 2rem; justify-content: space-between; padding: .7rem 0; }\n.ds-activity-message { margin: 0; max-width: 75ch; }\n.ds-activity-time { color: var(--muted, #aaa9a4); white-space: nowrap; font-size: .875rem; font-variant-numeric: tabular-nums; }\n@media (max-width: 650px) { .ds-activity { flex-direction: column; gap: .25rem; padding-block: .9rem; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Sparse Collectible Ape Club",
+    "overview": "Generous black space, a heavy italic project name, and one original ape portrait give the watch its clubhouse character. The approved comp establishes the composition and the transparent, cropped portrait. [Clean cutout comp](.impeccable/mocks/06-clean-cutout.png)\n\nPlain watch rows show current states at a glance. Observation times sit beside the work they describe, and the detail view gives findings, next actions, and source observations room to read.",
+    "keyCharacteristics": [
+      "One original head-and-shoulders ape directly on the black canvas.",
+      "Broad negative space, a compact wordmark, and a single display-scale project name.",
+      "Named watch states, restrained controls, and source evidence in plain text."
+    ],
+    "rules": [
+      {
+        "name": "The Named State Rule",
+        "body": "Express monitoring states in words and pair them with observation times when available.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do place original transparent ape cutouts directly on the canvas.",
+      "Do preserve the hierarchy between the display-scale project name and the quieter reading face.",
+      "Do show source and timing context for observations and keep unavailable or stale states visible."
+    ],
+    "donts": [
+      "Don't add portrait backplates, room illustrations, or decorative badges to the watch surface.",
+      "Don't substitute portrait colors or poses for written operational states."
+    ]
+  }
+}

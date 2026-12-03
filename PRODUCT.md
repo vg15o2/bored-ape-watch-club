@@ -33,8 +33,10 @@ changes, historical release receipts, and current live health are different clai
 - Cover project progress/blockers, engineering changes, and live product health.
 - Every finding has a source and observation time. Unavailable or stale evidence
   must remain visible as unavailable or stale.
-- Initial monitoring is read-only. Source changes, deployments, and paid model
-  generation are outside the initial watcher.
+- Themis monitoring is read-only. Source changes, application deployments, corpus
+  generation, and provider budget changes are outside the watcher. Bounded native
+  Codex investigations use the existing local ChatGPT sign-in; no paid API fallback
+  or new provider credentials are configured.
 - All project repositories belong to the user's personal GitHub account `vg15o2`.
   Do not create organisation repositories or change organisation settings.
 - Deploy on GitHub Pages at the personal account's `github.io` domain. The existing

@@ -21,7 +21,9 @@ Local source truth comes from the established Themis engineering monitor and its
 registered locations. Preserve their separation and distinguish staged outputs from
 serving releases. The monitor, source repositories, and production jobs are read-only
 inputs to this new project. Initial checks do not restart services, repair corpora,
-deploy application changes, alter existing provider budgets, or run paid models.
+deploy application changes, alter existing provider budgets, or configure paid API
+generation. Native Codex may investigate bounded public observations through the
+existing local ChatGPT sign-in, within the documented daily limit.
 
 ## GitHub Pages architecture
 

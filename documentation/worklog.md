@@ -108,3 +108,36 @@
   reduced motion, literal provider text, URL filtering, and cached-page restore.
 - GitHub Pages workflow hosting is configured on the personal project repository.
   Public deployment and recurring local service activation remain the next gates.
+
+## 2026-12-03 — First live release and recurring monitoring
+
+- Final operations review found and fixed an invalid systemd working directory,
+  unapproved nested report fields, cloud validation after publication, missing
+  personal-repository/main guards, and delayed report overwrite. Regressions were
+  observed failing, then all 49 Python and 10 JavaScript tests passed. Temporary
+  rendered units passed real systemd validation; a shallow Git simulation verified
+  concurrent local updates survive the cloud report rebase and build.
+- Squashed the reviewed implementation onto personal `main` as `f802057` and pushed
+  only that branch. Re-ran the full suites and static build on the integrated tree.
+  No feature history was published. Source Themis repositories remained read-only.
+- Preserved SQLite memory, four investigation reservations, logs, and four private
+  receipt files into `~/.local/state/bored-ape-watch-club/` before activation.
+  Directories are private (0700), files private (0600); no credentials were moved.
+- Installed `bored-ape-watch-club.service` and `.timer` from the stable main checkout.
+  The timer is enabled and active. Its first invoked cycle returned `Result=success`
+  and exit 0, collected twelve sources, and completed native reasoning at 11:57 UTC.
+  GitHub Contents API readback matched the canonical local report byte for byte
+  (`generated_at: 2026-12-03T11:57:38Z`).
+- [Initial GitHub Actions deployment](https://github.com/vg15o2/bored-ape-watch-club/actions/runs/47100854816)
+  succeeded. The workflow's cloud schedule is registered at minutes 07/22/37/52;
+  local checks are scheduled at 00/15/30/45 with up to 30 seconds of jitter.
+- Verified the public page, scripts, stylesheet, transparent portrait, both fonts,
+  and local/cloud JSON returned HTTP 200. Public reports contained twelve local
+  and three cloud sources. Opened the live site in the user's browser.
+- Ran `python3 tests/browser_smoke.py --cdp-port 9228 --url https://vg15o2.github.io/bored-ape-watch-club/`
+  against a fresh isolated Chrome target. Desktop 1440px and mobile 390px passed:
+  live watch loading, portrait/fonts, no horizontal overflow, details/filter/focus,
+  reduced motion, literal provider text, unsafe URL rejection, and restored polling.
+- Documentation now leads with the live site and records operating commands and
+  log paths. Local collection/reasoning still require the laptop and sign-ins;
+  cloud HTTP checks run independently. UI/UX remains open to ongoing iteration.

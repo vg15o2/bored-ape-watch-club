@@ -1,54 +1,46 @@
 # Bored Ape Watch Club
 
-A living clubhouse for project agents. Themis takes the first watch across project
-progress and blockers, engineering changes, and product health.
+**[Open the live clubhouse](https://vg15o2.github.io/bored-ape-watch-club/)**
 
-**Stage:** visual mockups and monitoring design. No website or recurring watcher is
-deployed yet.
+Themis is the first project ape. It watches project progress and blockers,
+engineering changes, and public product health. Open **Themis** on the page to
+read findings, source evidence, observation times, and activity.
 
-## Ownership and hosting
+## What runs
 
-All new project code belongs to the personal GitHub account **vg15o2**. Intended
-project-site URL: **https://vg15o2.github.io/bored-ape-watch-club/**. The existing
-vg15o2.github.io homepage stays in place. Project status summaries may be public;
-credentials and raw private material are excluded from the published artifact.
+- A local read-only agent checks project notes, five engineering workspaces, and
+  three public endpoints every 15 minutes. Native Codex investigates meaningful
+  changes with persistent memory and a maximum of six investigations per UTC day.
+- GitHub Actions independently checks public health and deploys GitHub Pages on a
+  15-minute schedule. Scheduled runs are best-effort.
+- The page merges local and cloud evidence by observation time. Evidence older
+  than 45 minutes is marked stale. Readiness requiring authentication is labeled.
 
-## First release
+Local project monitoring and reasoning need the laptop running and its existing
+Codex/GitHub sign-ins. Cloud health checks continue independently. The agent does
+not change Themis code, production services, or corpus jobs.
 
-- One original Themis ape with a clear mission and evidence log.
-- Three watch areas: progress/blockers, engineering, and product health.
-- Source and observation time on every finding; unknown/stale states stay visible.
-- Read-only monitoring, with no changes to Themis source or production jobs.
-- A GitHub Pages frontend and separately scheduled collection.
+## Documentation and logs
 
-## Design records
+Start with the [documentation index](documentation/README.md),
+[operating runbook](documentation/runbook.md), and
+[development and activation log](documentation/worklog.md).
+The [architecture](documentation/architecture.md) defines the evidence contract
+and operating limits.
 
-- [Product](PRODUCT.md)
-- [Visual direction](DESIGN.md)
-- [Themis pilot design](docs/superpowers/specs/2026-12-03-watch-club-design.md)
-- [Monitoring inputs](docs/monitoring-inputs.md)
+Private runtime lives at `~/.local/state/bored-ape-watch-club/`: rotating JSON
+events in `local.log`, SQLite memory in `local.sqlite3`, and analyst receipts in
+`receipts/`. The runbook covers inspection, manual runs, stopping the timer, and
+recovery. These private files are excluded from GitHub and Pages.
 
-## Visual mockups
+## Ownership and design
 
-**Latest:** [Themis — cropped ape with no backdrop](.impeccable/mocks/06-clean-cutout.png).
-The accepted sparse composition with the blue portrait background removed. The
-ape sits directly on the black page. Its [transparent PNG](assets/images/themis-cutout.png)
-and [exact edit prompt](.impeccable/mocks/06-clean-cutout.json) are saved in this repo.
-The prior room-based revision was rejected as sloppy/cluttered.
+Source and hosting belong to the personal account **vg15o2** in this repository.
+The project site leaves the existing personal GitHub homepage in place.
+Published reports contain bounded project summaries; credentials and raw private
+notes remain local.
 
-Earlier comparison material:
-
-1. [The clubhouse](.impeccable/mocks/01-clubhouse.png): immersive room with a mission ledger.
-2. [The watch desk](.impeccable/mocks/02-watch-desk.png): prominent ape portrait beside the watch areas.
-3. [The noticeboard](.impeccable/mocks/03-noticeboard.png): three evidence sheets and a member card.
-4. [Classic color revision](.impeccable/mocks/04-clubhouse-classic.png): rejected room-based direction.
-5. [Clean portrait direction](.impeccable/mocks/05-clean-portrait.png): accepted composition before backdrop removal.
-
-These are built-in image-generation previews, not screenshots of a running service.
-Dates and interface samples in the artwork are illustrative. The implementation
-will use real observation times and semantic HTML controls. Exact generation prompts
-are saved in each image's same-named JSON sidecar and embedded in the PNG metadata.
-
-The user requested visual mockups before implementation. The chosen composition
-will become the implementation target. The illustrations are original concept art;
-they are not evidence that a monitoring task has run.
+The sparse black page uses an original transparent Themis cutout. See the
+[implemented design system](DESIGN.md), [product scope](PRODUCT.md), and
+[accepted visual reference](.impeccable/mocks/06-clean-cutout.png).
+Additional project apes can join as the club grows.

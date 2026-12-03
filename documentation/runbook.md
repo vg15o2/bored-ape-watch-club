@@ -10,9 +10,9 @@
 - GitHub Pages serves public summaries. Browser Refresh reads reports; it does not
   start a model or collector. Sources more than 45 minutes old are marked stale.
 
-Intended public site: https://vg15o2.github.io/bored-ape-watch-club/ . See the work log
-for actual activation and verification results; these instructions alone do not
-establish that a timer, investigation, or deployment has run.
+Live public site: https://vg15o2.github.io/bored-ape-watch-club/ . The local timer,
+native investigation, report publication, and Pages deployment were activated and
+verified on 2026-12-03. See the work log for the recorded results.
 
 ## Run once
 
@@ -77,6 +77,11 @@ local records. Public JSON is not a substitute for the private execution receipt
 The local publisher uses existing `gh` authentication and updates only the public
 `data/local.json` in the personal repository. It never stores the broad local token
 as a GitHub Actions secret.
+
+The publisher validates the closed version-1 report before sending any bytes and
+preserves a newer remote observation when an older report is retried. The Actions
+job runs only on this personal repository's `main`, validates before writing Git
+history, and rebuilds after synchronizing any concurrent local report.
 
 ```bash
 python3 scripts/publish-local.py "$HOME/.local/state/bored-ape-watch-club/local.json"

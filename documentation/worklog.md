@@ -171,3 +171,14 @@
 - User accepts this as a first spatial prototype and has a higher premium visual
   bar for a later pass. Current priority shifts to agent monitoring/reasoning/project
   workflows after this deployment; further 3D polish is explicitly deferred.
+
+## 2026-12-03 — Pages artifact discovery and rerun recovery
+
+- The first 3D run passed all tests/build/upload, then Pages discovered zero artifacts
+  immediately after upload. A later API read found the uploaded artifact. A failed-job
+  rerun uploaded another copy and Pages then rejected two identically named artifacts.
+- Split build/upload and deployment into dependent jobs, with a bounded discovery
+  settling delay. Artifact names include run and attempt; deployment consumes the
+  completed build job's exact output, including when only deployment is retried.
+- References: [artifact discovery issue](https://github.com/actions/deploy-pages/issues/451)
+  and [GitHub's build/deploy dependency guidance](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages#linking-separate-build-and-deploy-jobs).

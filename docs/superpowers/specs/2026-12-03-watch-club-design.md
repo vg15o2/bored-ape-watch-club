@@ -48,6 +48,11 @@ have pre-existing changes. The artifact workspace contains 267,253 files. Its me
 fingerprint changed relative to the monitor baseline. Several historical release and
 evaluation records require refreshed evidence before supporting current-state claims.
 
+A one-time public HTTP probe during this design session returned 200 for the
+application homepage, 200 for /api/v2/health, and 401 for /api/v2/ready. The last
+response means authentication is required; authenticated readiness is unverified.
+No recurring monitoring or deployment is established by these observations.
+
 The personal vg15o2/themis repository is private. Remote prod-p last records a September
 commit, whereas the local Themis-apex snapshot has November commits. Engineering
 reports must label local and remote observations separately rather than treating the

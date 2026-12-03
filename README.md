@@ -28,6 +28,17 @@ credentials and raw private material are excluded from the published artifact.
 - [Themis pilot design](docs/superpowers/specs/2026-12-03-watch-club-design.md)
 - [Monitoring inputs](docs/monitoring-inputs.md)
 
+## Visual mockups
+
+1. [The clubhouse](.impeccable/mocks/01-clubhouse.png): immersive room with a mission ledger.
+2. [The watch desk](.impeccable/mocks/02-watch-desk.png): prominent ape portrait beside the watch areas.
+3. [The noticeboard](.impeccable/mocks/03-noticeboard.png): three evidence sheets and a member card.
+
+These are built-in image-generation previews, not screenshots of a running service.
+Dates and interface samples in the artwork are illustrative. The implementation
+will use real observation times and semantic HTML controls. Exact generation prompts
+are saved in each image's same-named JSON sidecar and embedded in the PNG metadata.
+
 The user requested visual mockups before implementation. The chosen composition
 will become the implementation target. The illustrations are original concept art;
 they are not evidence that a monitoring task has run.

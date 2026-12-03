@@ -3,56 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="Themis takes the first watch. Project progress, engineering, and public product health.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Bored Ape Watch Club — Themis</title>
+  <meta name="theme-color" content="#171e19">
+  <meta name="description" content="A little club for apes with projects to watch. Explore the 3D clubhouse and visit Themis's office for real project evidence.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Bored Ape Watch Club — The Clubhouse</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
+  <script type="module" src="./club-scene.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#the-watch">Skip to Themis</a>
+  <a class="skip-link" href="#the-watch">Skip to project reports</a>
   <header class="masthead wrap">
-    <a class="wordmark" href="#the-watch">Bored Ape Watch Club</a>
-    <nav aria-label="Main navigation"><a href="#the-watch">The watch</a><a href="#activity">Activity</a></nav>
+    <a class="wordmark" href="#clubhouse" aria-label="Bored Ape Watch Club home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 13C5 8 3 20 10 21M28 13c7-5 9 7 2 8M10 16c0-15 20-15 20 0v10c0 12-20 12-20 0Z"/><path d="M13 18h5m4 0h5M16 27h8M16 23c0-5 8-5 8 0"/></svg><span>Bored Ape<br>Watch Club</span></a>
+    <nav aria-label="Main navigation"><a href="#clubhouse" aria-current="page">Clubhouse</a><a href="#the-watch">Themis</a><a href="https://github.com/vg15o2/bored-ape-watch-club/tree/main/documentation" target="_blank" rel="noopener noreferrer">Docs</a></nav>
+    <span class="club-members">One ape. On watch.</span>
   </header>
-
-  <main class="wrap">
-    <section class="hero" id="the-watch" aria-labelledby="project-name">
-      <div class="project-copy">
-        <h1 id="project-name">Themis</h1>
-        <p class="intro">Your first project watcher.</p>
+  <main>
+    <section class="clubhouse" id="clubhouse" aria-labelledby="club-title">
+      <div class="scene-heading wrap"><h1 id="club-title">The clubhouse.</h1><p>A little less bored.<br>A lot more on top of things.</p></div>
+      <div id="club-canvas" class="club-canvas" aria-label="Interactive three-dimensional clubhouse"></div>
+      <div class="scene-loading" id="scene-loading" role="status"><span class="loading-mark"></span><span>Opening the club…</span></div>
+      <div class="scene-fallback" id="scene-fallback" hidden><h2>The club is still open.</h2><p>The 3D view could not start on this device. All project reports are available below.</p><button type="button" id="retry-scene">Try 3D again</button></div>
+      <div class="room-tags" id="room-tags" aria-label="Offices in the 3D club"></div>
+      <div class="scene-tools" aria-label="3D view controls">
+        <button type="button" id="scene-home" aria-label="Show the whole clubhouse" title="Whole clubhouse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg></button>
+        <button type="button" id="scene-zoom-in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button type="button" id="scene-zoom-out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" id="scene-motion" aria-label="Pause ambient animation" aria-pressed="false" title="Pause animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-path" d="M8 5v14M16 5v14"/><path class="play-path" d="m8 5 11 7-11 7Z"/></svg></button>
+      </div>
+      <p class="scene-hint" id="scene-hint">Drag to explore <span>·</span> Scroll to zoom <span>·</span> Pick an office</p>
+      <span class="scene-caption">Built for a growing troop.</span>
+    </section>
+    <section class="room-directory wrap" aria-label="Choose a project office">
+      <div class="directory-title"><span>The offices</span><span id="room-message" role="status">Make yourself at home.</span></div>
+      <div class="room-links">
+        <button type="button" data-room="themis" aria-pressed="false"><span class="room-name">Themis</span><span class="room-subtitle" id="club-agent-state">Reading reports</span><span class="room-enter">Visit office</span></button>
+        <button type="button" data-room="project-two" aria-pressed="false"><span class="room-name">Next project</span><span class="room-subtitle">Under construction</span><span class="room-enter">Take a peek</span></button>
+        <button type="button" data-room="project-three" aria-pressed="false"><span class="room-name">More to come</span><span class="room-subtitle">Under construction</span><span class="room-enter">Take a peek</span></button>
+      </div>
+    </section>
+    <div class="report-wrap wrap">
+      <section class="project-summary" id="the-watch" aria-labelledby="project-name">
+        <div class="project-intro"><figure class="ape"><img src="./assets/images/themis-cutout.png" width="1254" height="1254" alt="Themis, the first project ape" loading="lazy"></figure><div><h2 id="project-name">Themis</h2><p>Project watcher. Permanently unimpressed.</p></div></div>
         <div class="watch-list" aria-label="Themis watches">
           <button class="watch-row" type="button" data-category="progress"><span>Progress &amp; blockers</span><span class="watch-state" id="progress-state">Loading</span></button>
           <button class="watch-row" type="button" data-category="engineering"><span>Engineering</span><span class="watch-state" id="engineering-state">Loading</span></button>
           <button class="watch-row" type="button" data-category="health"><span>Product health</span><span class="watch-state" id="health-state">Loading</span></button>
         </div>
-        <button class="open-watch" id="open-watch" type="button" aria-expanded="false" aria-controls="watch-details">Open Themis</button>
-        <p class="observation-note" id="observation-note" aria-live="polite">Reading the latest observations.</p>
-      </div>
-      <figure class="ape"><img src="./assets/images/themis-cutout.png" width="1254" height="1254" alt="Themis, a silver-gray ape with a patiently unimpressed expression" fetchpriority="high"></figure>
-    </section>
-
-    <section class="watch-details" id="watch-details" aria-labelledby="detail-heading" tabindex="-1" hidden>
-      <div class="section-top"><h2 id="detail-heading">Inside the watch</h2><button class="text-button" id="close-watch" type="button">Close details</button></div>
-      <p class="reasoning-summary" id="reasoning-summary"></p>
-      <p class="quiet" id="reasoning-note"></p>
-      <div class="filters" role="group" aria-label="Filter findings">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="progress" aria-pressed="false">Progress</button>
-        <button type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
-        <button type="button" data-filter="health" aria-pressed="false">Health</button>
-      </div>
-      <div id="findings"></div>
-      <details class="source-disclosure"><summary>Inspect source observations</summary><div id="sources"></div></details>
-    </section>
-
-    <section class="activity" id="activity" aria-labelledby="activity-heading">
-      <div class="section-top"><h2 id="activity-heading">Recent activity</h2><button class="text-button" id="refresh" type="button">Refresh reports</button></div>
-      <p id="report-notice" class="notice" role="status" hidden></p>
-      <ol id="activity-list"><li class="empty">Reading the watch log.</li></ol>
-    </section>
+        <div class="project-actions"><button class="open-watch" id="open-watch" type="button" aria-expanded="false" aria-controls="watch-details">Open Themis reports</button><p class="observation-note" id="observation-note" aria-live="polite">Reading the latest observations.</p></div>
+      </section>
+      <section class="watch-details" id="watch-details" aria-labelledby="detail-heading" tabindex="-1" hidden>
+        <div class="section-top"><h2 id="detail-heading">Inside the watch</h2><button class="text-button" id="close-watch" type="button">Close details</button></div>
+        <p class="reasoning-summary" id="reasoning-summary"></p><p class="quiet" id="reasoning-note"></p>
+        <div class="filters" role="group" aria-label="Filter findings"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="progress" aria-pressed="false">Progress</button><button type="button" data-filter="engineering" aria-pressed="false">Engineering</button><button type="button" data-filter="health" aria-pressed="false">Health</button></div>
+        <div id="findings"></div><details class="source-disclosure"><summary>Inspect source observations</summary><div id="sources"></div></details>
+      </section>
+      <section class="activity" id="activity" aria-labelledby="activity-heading"><div class="section-top"><h2 id="activity-heading">From the watch log</h2><button class="text-button" id="refresh" type="button">Refresh reports</button></div><p id="report-notice" class="notice" role="status" hidden></p><ol id="activity-list"><li class="empty">Reading the watch log.</li></ol></section>
+    </div>
   </main>
-  <footer class="wrap footer"><a href="https://github.com/vg15o2/bored-ape-watch-club/tree/main/documentation" target="_blank" rel="noopener noreferrer">Documentation</a></footer>
+  <footer class="wrap footer"><span>A club for projects that never stand still.</span><a href="https://github.com/vg15o2/bored-ape-watch-club/tree/main/documentation" target="_blank" rel="noopener noreferrer">Documentation &amp; operating log</a></footer>
 </body>
 </html>

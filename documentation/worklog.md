@@ -141,3 +141,33 @@
 - Documentation now leads with the live site and records operating commands and
   log paths. Local collection/reasoning still require the laptop and sign-ins;
   cloud HTTP checks run independently. UI/UX remains open to ongoing iteration.
+
+## 2026-12-03 — Navigable 3D clubhouse upgrade
+
+- User rejected the static landing experience and requested a minimal BAYC-inspired
+  office club with genuine 3D navigation, an animated ape per project, and future
+  rooms under construction. They selected dollhouse orbit/zoom/room navigation.
+  This supersedes the former portrait comp and uses a code-led runtime surface.
+- Added an original procedural three-room club with a furnished Themis office,
+  articulated ape, construction scaffolding/barriers, warm timber and olive palette.
+  Self-hosted pinned Three.js 0.187.0 and its MIT license; no external runtime CDN.
+- Integrated orbit, zoom, room camera moves, keyboard/touch controls, pause,
+  reduced motion and lifecycle handling. Themis retains real findings and source
+  evidence; the construction rooms do not invent active projects or agents.
+- Initial real WebGL desktop/mobile inspection verified navigation and evidence.
+  One correction batch fixed paused-clock accounting, close-office text contrast,
+  mobile label overlap/empty space, and report-state indicator/fallback behavior.
+- Existing watcher service, schedules, runtime memory and Themis sources are outside
+  this UI change. Final review, documentation and deployed verification follow.
+- Final gesture review reproduced pinch-release and out-and-back false picks with
+  trusted Chrome touch input. The correction tracks every pointer and rejects the
+  entire gesture once it moves or becomes multi-touch. A direct canvas tap enters
+  Themis, a pinch zooms without selecting, and an out-and-back drag rotates without
+  selecting. Mobile instructions now say Pinch to zoom. Final review: ship.
+- Final source verification: 49 Python and 14 Node tests passed, plus real WebGL
+  desktop/mobile behavior, trusted touch regression, context-loss fallback/retry,
+  and lifecycle checks. Source whitespace checks exclude untouched upstream vendor
+  formatting. Both design artifacts describe the implemented 3D world and 15 type roles.
+- User accepts this as a first spatial prototype and has a higher premium visual
+  bar for a later pass. Current priority shifts to agent monitoring/reasoning/project
+  workflows after this deployment; further 3D polish is explicitly deferred.

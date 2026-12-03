@@ -44,7 +44,9 @@ changes, historical release receipts, and current live health are different clai
 - The user explicitly approved public project status summaries on the site.
   Credentials, private document contents, raw traces, and personal conversations are
   not status summaries and must not be copied into the public artifact.
-- The user selected a visual mockup before implementation (`buildPath: comp`).
+- The user replaced the static portrait with a real-time 3D clubhouse and selected
+  dollhouse navigation: drag to orbit, zoom, and click a project room to enter.
+  This surface uses a code-led runtime build; the old portrait comp is historical.
 - GitHub Pages is static hosting. Recurring collection runs separately, using
   GitHub Actions for cloud-accessible sources and a local bridge for local evidence.
 
@@ -53,8 +55,10 @@ changes, historical release receipts, and current live health are different clai
 Working name: Bored Ape Watch Club. User-provided visual reference:
 https://og.boredapeyachtclub.com/#/home . Apes represent agents; later, named ape
 avatars will represent organisation members. Use original characters and artwork.
-The user accepted the sparse portrait layout and requested background-free cropped
-apes. A supplied collection of favorite ape images informs subsequent characters.
+The current direction is a minimal 3D office clubhouse, with an original animated
+Themis ape and future project rooms under construction. A supplied collection of
+favorite ape images informs subsequent characters. Do not label unfinished rooms
+as active projects or invent monitoring data. Preserve source evidence and times.
 
 ## Evidence on Hand
 

@@ -1,41 +1,63 @@
 ---
 name: Bored Ape Watch Club
-description: A sparse illustrated clubhouse for project watchers.
+description: A navigable 3D ape office clubhouse with public project reports.
 colors:
-  ink: "#f7f5ee"
-  canvas: "#050505"
-  muted: "#aaa9a4"
-  line: "#353532"
-  focus: "#ded8c7"
+  ink: "#f3eddb"
+  canvas: "#171e19"
+  muted: "#b5bca8"
+  line: "#465043"
+  accent: "#d8ba79"
+  focus: "#f0cf8e"
+  room-tag: "#202a22"
+  room-tag-active: "#334130"
+  room-tag-line: "#77846b"
+  room-tag-note: "#c3c8b4"
+  watching: "#bbd59c"
+  attention: "#ffb761"
+  stale: "#c4aa82"
+  unavailable: "#e79178"
+  setup: "#a0b5c2"
 typography:
   display:
     fontFamily: "ClubDisplay, sans-serif"
-    fontSize: "clamp(4rem, 7.1vw, 6rem)"
+    fontSize: "clamp(2.2rem, 3.7vw, 3.5rem)"
     fontWeight: 800
-    lineHeight: 1.05
+    lineHeight: 1.15
+    letterSpacing: "-.035em"
+  display-mobile:
+    fontFamily: "ClubDisplay, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 800
+    lineHeight: 1.15
     letterSpacing: "-.035em"
   wordmark:
     fontFamily: "ClubDisplay, sans-serif"
-    fontSize: "clamp(1.05rem, 1.7vw, 1.6rem)"
+    fontSize: "1.05rem"
     fontWeight: 800
-    lineHeight: 1.1
+    lineHeight: 1.05
     letterSpacing: "-.025em"
-  action:
+  project:
     fontFamily: "ClubDisplay, sans-serif"
-    fontSize: "1.1rem"
+    fontSize: "2.5rem"
     fontWeight: 800
-    lineHeight: 1.55
-  lead:
-    fontFamily: "ClubText, sans-serif"
-    fontSize: "clamp(1.1rem, 1.8vw, 1.45rem)"
-    fontWeight: 400
-    lineHeight: 1.55
+    lineHeight: 1.2
   headline:
     fontFamily: "ClubText, sans-serif"
-    fontSize: "1.15rem"
-    fontWeight: 600
+    fontSize: "1.3rem"
+    fontWeight: 500
     lineHeight: 1.55
     letterSpacing: "-.02em"
+  headline-mobile:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: "1.15rem"
+    fontWeight: 500
+    lineHeight: 1.55
+    letterSpacing: "-.02em"
+  room-name:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: "1.2rem"
+    fontWeight: 500
+    lineHeight: 1.55
   title:
     fontFamily: "ClubText, sans-serif"
     fontSize: "1.1rem"
@@ -46,9 +68,29 @@ typography:
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.55
+  compact-body:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: ".95rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  control:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: ".9rem"
+    fontWeight: 400
+    lineHeight: 1.55
   label:
     fontFamily: "ClubText, sans-serif"
     fontSize: ".875rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  caption:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: ".8125rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  caption-mobile:
+    fontFamily: "ClubText, sans-serif"
+    fontSize: ".75rem"
     fontWeight: 400
     lineHeight: 1.55
   source-facts:
@@ -57,140 +99,171 @@ typography:
     fontWeight: 400
     lineHeight: 1.6
 rounded:
-  square: "0px"
+  tag: "2px"
+  tool: "3px"
+  circle: "50%"
 spacing:
   compact: ".5rem"
   base: "1rem"
-  row: "1.5rem"
   section: "2rem"
-  masthead: "2.5rem"
-  navigation: "3rem"
-  hero-columns: "4rem"
+  gutter: "48px"
+  tablet-gutter: "32px"
+  phone-gutter: "20px"
 components:
-  button-primary:
+  button-report:
     backgroundColor: "transparent"
     textColor: "{colors.ink}"
-    typography: "{typography.action}"
-    rounded: "{rounded.square}"
-    padding: ".65rem 1.4rem"
-  button-primary-hover:
-    backgroundColor: "{colors.ink}"
+    typography: "{typography.control}"
+    rounded: "{rounded.tag}"
+    padding: ".65rem 1.2rem"
+  button-report-hover:
+    backgroundColor: "{colors.accent}"
     textColor: "{colors.canvas}"
   button-quiet:
     backgroundColor: "transparent"
     textColor: "{colors.muted}"
     typography: "{typography.label}"
     padding: ".35rem 0"
-  navigation:
+  scene-tool:
+    backgroundColor: "{colors.canvas}"
+    textColor: "{colors.muted}"
+    rounded: "{rounded.tool}"
+    size: "40px"
+  room-tag:
+    backgroundColor: "{colors.room-tag}"
     textColor: "{colors.ink}"
-    typography: "{typography.body}"
-  watch-row:
+    typography: "{typography.label}"
+    rounded: "{rounded.tag}"
+    padding: "8px 12px"
+  room-tag-active:
+    backgroundColor: "{colors.room-tag-active}"
+  room-directory:
     backgroundColor: "transparent"
     textColor: "{colors.ink}"
-    padding: ".25rem 0"
+    padding: ".6rem 0 .8rem"
+  navigation:
+    textColor: "{colors.muted}"
+    typography: "{typography.control}"
+  watch-row:
+    textColor: "{colors.ink}"
+    typography: "{typography.compact-body}"
+    padding: ".5rem 0"
     width: "100%"
   filter:
     backgroundColor: "transparent"
     textColor: "{colors.muted}"
-    typography: "{typography.body}"
+    typography: "{typography.control}"
     padding: ".4rem 0"
   filter-selected:
     textColor: "{colors.ink}"
   finding:
     textColor: "{colors.ink}"
-    padding: "1.5rem 0"
-  activity-time:
-    textColor: "{colors.muted}"
-    typography: "{typography.label}"
+    padding: "1.3rem 0"
   source-disclosure:
-    textColor: "{colors.ink}"
+    textColor: "{colors.muted}"
     typography: "{typography.body}"
-    padding: ".5rem 0"
+    padding: ".75rem 0"
 ---
 
 # Design System: Bored Ape Watch Club
 
 ## Overview
 
-**Creative North Star: "A Sparse Collectible Ape Club"**
+**Creative North Star: "The Cutaway Clubhouse"**
 
-Generous black space, a heavy italic project name, and one original ape portrait give the watch its clubhouse character. The approved comp establishes the composition and the transparent, cropped portrait. [Clean cutout comp](.impeccable/mocks/06-clean-cutout.png)
+An original, real-time architectural miniature gives the watch a physical home. The cutaway opens onto a furnished office for Themis on the left and two visibly unfinished rooms on the right. Warm timber, an italic club wordmark, and a few purposeful props give the office its character.
 
-Plain watch rows show current states at a glance. Observation times sit beside the work they describe, and the detail view gives findings, next actions, and source observations room to read.
+The dark olive stage continues into the site chrome and report pages. Compact room labels and plain office buttons connect the scene to a report surface with readable findings, observation times, and source evidence.
 
 **Key Characteristics**
 
-- One original head-and-shoulders ape directly on the black canvas.
-- Broad negative space, a compact wordmark, and a single display-scale project name.
-- Named watch states, restrained controls, and source evidence in plain text.
+- An open-sided office miniature with a furnished room and two rooms under construction.
+- A continuous dark olive canvas, warm cream type, and restrained brass trim.
+- An original animated ape and report states named in text.
 
 ## Colors
 
-The interface uses a warm monochrome palette. The ape carries the illustration color.
+Warm cream and brass meet dark olive in the interface. The scene adds walnut, honey-toned floorboards, pale plaster, and green furniture.
 
 ### Primary
 
-- **Warm White** (`ink`) carries primary text and the main button border. On button hover it fills the button.
+- **Warm Cream** (`ink`) carries headings, primary text, and selected navigation and findings filters.
+- **Brass** (`accent`) marks entry actions, the Themis tag border, selected directory rows, and the report button.
+- **Warm Focus** (`focus`) marks keyboard focus with a 2px outline and 5px offset. The canvas uses the same outline with a 5px inset.
+
+### Secondary
+
+- The Themis dot uses **Watching Green**, **Attention Amber**, **Stale Tan**, **Unavailable Terracotta**, and **Setup Blue**. The office monitor responds to the same report state with its own in-scene materials.
 
 ### Neutral
 
-- **Near Black** (`canvas`) runs continuously behind the interface and the transparent portrait.
-- **Muted Gray** (`muted`) carries watch states, timestamps, secondary actions, historical findings, and empty or unavailable notices.
-- **Charcoal Rule** (`line`) separates activity, expanded details, findings, and source observations.
-- **Warm Focus** (`focus`) marks keyboard focus with a solid outline (2px) and offset (6px).
+- **Dark Olive** (`canvas`) joins the HTML background and WebGL clear color.
+- **Muted Sage** (`muted`) carries secondary text, timestamps, instructions, and inactive controls.
+- **Olive Rule** (`line`) divides navigation, directory, findings, sources, and activity.
+- **Tag Olive** (`room-tag`), **Raised Olive** (`room-tag-active`), **Tag Border** (`room-tag-line`), and **Tag Note** (`room-tag-note`) keep room names and secondary labels readable over the model.
 
-**The Named State Rule.** Express monitoring states in words and pair them with observation times when available.
+**The Named State Rule.** Show the watch state in words and preserve its observation time when available. Themis’s room dot and monitor signal supplement the written state.
 
 ## Typography
 
-ClubDisplay is the locally loaded italic display face (800). It appears on the uppercase project name, uppercase wordmark, and title-case primary action. ClubText is the locally loaded regular reading face (400–600), with sans-serif fallbacks for both families.
+Self-hosted ClubDisplay is an italic face at weight 800. Use it for the clubhouse heading, uppercase wordmark, and uppercase Themis report title. Self-hosted ClubText is the regular reading face for navigation, room names, reports, and metadata. Both have sans-serif fallbacks.
 
-- **Display** uses a tight uppercase project heading (4–6rem, 1.05 line height). The wordmark uses its own smaller fluid scale (1.05–1.6rem) and shifts to 1rem with a 1.2 line height on mobile.
-- **Lead** introduces the project in regular ClubText (1.1–1.45rem). It holds at 1.1rem on mobile.
-- **Headlines and titles** use 600 at 1.15rem for section headings and 500 at 1.1rem for finding titles. Source titles use 500 at 1rem.
-- **Body and labels** use regular ClubText for prose, navigation, watch rows, and metadata. The watch label is 1.1rem at full width and 1rem at 900px and below. Watch states use .95rem, notices .9rem, and timestamps and evidence labels .875rem.
-- **Source facts** use a system monospace face (.875rem, 1.6 line height). Activity timestamps use tabular numerals.
+- **Display** uses 2.2–3.5rem at a 1.15 line height, with 2rem on mobile.
+- **Project title and wordmark** use 2.5rem and 1.05rem respectively. Mobile uses 2.2rem and .85rem.
+- **Headlines and titles** use ClubText at weight 500. Report section headings use 1.3rem, room names use 1.2rem, and finding titles use 1.1rem. Mobile room names use .95rem and report section headings use 1.15rem.
+- **Body and labels** use a 1.55 line height. Body is 1rem. Watch rows, next actions, and activity messages use .95rem, and navigation and report buttons use .9rem. Compact labels and timestamps use .875rem and .8125rem. On mobile, scene hints and secondary office directory text use .75rem. The scene introduction uses a 1.6 line height.
+- **Source facts** use a wrapping system monospace face (.875rem, 1.6 line height). Activity timestamps use tabular numerals.
 
 ## Layout
 
-A centered wrapper caps the content at 1280px and starts with 48px side gutters. The desktop hero uses two equal columns and a 4rem gap, with the project copy first and the cutout centered in the second column. The hero is at least 690px tall, rising to 720px at 1500px and wider. The watch list is at most 34rem wide, and the portrait image is at most 40rem wide.
+The main wrapper caps at 1400px with 48px gutters and a 98px masthead. The canvas spans the viewport behind the heading and controls. The scene is 78vw tall, with a 610px minimum and 790px cap, and rises to 820px at widths of 1600px and above.
 
-At 900px and below, the gutters narrow to 32px, the hero gap drops to 1rem, and the hero minimum height drops to 620px. At 650px and below, the gutters narrow to 20px and the hero becomes one column with content-driven height. The portrait follows the observation note and is centered at up to 27rem. The wordmark can wrap and the two navigation links stay inline. Activity timestamps move below their messages, and the footer uses a column.
+At 1000px and below, gutters narrow to 32px, the scene uses 73vw with a 570px minimum, and the directory drops its secondary action text. At 650px and below, gutters narrow to 20px, the masthead is 85px, and the scene is 500px tall. Controls stack at the right. The mobile overview displays only the floating Themis label, while the three-column HTML directory keeps every room available. The room view clears the overview heading and caption from the composition so the office can fill the stage.
 
-Give evidence a readable measure. The investigation summary, finding paragraphs, and activity text cap at 70ch, 72ch, and 75ch respectively. Separate detail and activity sections with a rule and generous vertical padding (2.1rem above and 2.6rem below).
+The report wrapper caps at 1100px. Its introduction and watch list use two columns that stack on mobile. Investigation summaries, finding paragraphs, and activity text cap at 70ch, 72ch, and 75ch. Mobile activity places each timestamp beneath its message.
 
 ## Elevation & Depth
 
-Use a single flat canvas. The portrait silhouette, open space, thin rules, and changes in type scale carry the visual hierarchy. The portrait itself has simple shading.
+The model’s geometry, perspective, warm directional light, cool fill, and cast shadows define the depth of the clubhouse. The HTML uses hairline rules and tonal changes. Floating room labels have a soft separation shadow (`0 6px 15px #0a100b30`).
+
+**The Model Carries the Depth Rule.** Let the architecture carry the scene’s depth and keep the report surfaces flat.
 
 ## Shapes
 
-Use square controls, straight single-pixel rules, and unboxed evidence rows. The original Themis character is a transparent head-and-shoulders cutout with silver-gray fur, a sand muzzle, half-lidded eyes, and a black shirt. Preserve the contour and let the surrounding page supply the background.
+Open walls expose the office floors and make the room boundaries readable from above. Straight framing and timber edges contrast with the rounded ape silhouette and soft furnishings. The ape, architecture, and props use original procedural geometry. The existing portrait appears as a small crop in the report introduction.
+
+HTML uses straight 1px rules, lightly softened room tags and bordered report actions (2px), and square camera buttons with a 3px radius. Status dots and the loading ring are circular.
 
 ## Components
 
-### Primary and secondary actions
+### Navigation and camera controls
 
-Open Themis is a square, transparent button with a 1px Warm White outline and .65rem by 1.4rem padding. Hover fills the outline with Warm White and switches the label to Near Black. Close details and Refresh reports use Muted Gray text and underline on hover. While refresh is running, its label changes to “Reading reports” and the control is disabled at half opacity.
+Pair the line-drawn ape mark with the club wordmark. Navigation is muted at rest, warm cream for the current link, and underlined on hover. Mobile retains Clubhouse and Themis.
 
-### Navigation and focus
+The camera toolbar uses named buttons with line icons for overview, zoom in, zoom out, and ambient motion. Desktop buttons are 40px square. Mobile uses 36px square buttons with a translucent olive background. Pause freezes ambient typing, blinking, head movements, and the fan while leaving navigation available.
 
-Place the club wordmark and two plain navigation links at opposite ends of the masthead. Navigation and footer links gain an underline on hover. Links, buttons, and the native source disclosure use the Warm Focus outline for keyboard focus. Opening details moves focus to the section and scrolls to it. Closing details returns focus to Open Themis. Page and detail scrolling use smooth motion and honor reduced motion.
+### Room tags and office directory
 
-### Watch rows and findings filters
+Room tags follow their projected positions. Hover and selected tags use a raised olive fill and brass border. The selected room alone can retain a floating tag in room view when its anchor fits inside the viewport.
 
-Align each watch label left and its muted state right. Underline the label on row hover. A row opens details for its category, while Open Themis opens all findings. The initial `Loading` state gives way to `Watching`, `Needs review`, `Unavailable`, `Not connected`, or `Stale` from the reports. The observation note supplies timing and connection context. The portrait stays static.
+The directory uses three text buttons, upright rules between them, and a brass bottom rule for hover and selection. Buttons report selection with `aria-pressed`. Themis’s entry shows the written aggregate watch state. The other rooms show “Under construction” and explain that an agent has yet to be assigned.
 
-Filters wrap as plain text buttons. The selected filter uses Warm White and a 1px underline, with selection conveyed by `aria-pressed`.
+### Clubhouse scene
 
-### Findings, source observations, and activity
+Drag to orbit, scroll or pinch to zoom, and select room geometry, a floating tag, or an office directory button to visit. Home restores the overview. The focused canvas accepts arrow keys to orbit, plus or equals and minus to zoom, Home or Escape to restore the overview, and Enter to visit Themis. Native directory buttons provide a keyboard route to all rooms.
 
-An expanded finding uses an open row with a Charcoal Rule above it, a reading-face title, and muted category, state, source, and timing metadata. Historical evidence is labeled and muted. Next actions are shown when supplied. Source observations sit in a native disclosure with wrapping monospace facts. Activity uses a plain list with muted timestamps and an explicit message when the log is empty.
+The normal room transition eases over 850ms. Reduced motion disables camera tweening, orbit damping, ambient animation, the loading spinner, room tag transitions, and smooth scrolling. If WebGL cannot start or loses context, the fallback offers a retry. The HTML directory and reports remain available.
+
+### Report actions and evidence
+
+Visiting Themis opens findings below the scene and keeps the current scroll position and focus. The brass-outlined “Open Themis reports” button and the plain watch rows move focus to the findings. A row opens its own category. “Close details” returns focus to the report button. Quiet actions underline on hover, and refresh temporarily shows “Reading reports” at half opacity.
+
+Findings use unboxed rows with a top rule, a title, and muted state, source, and timing metadata. Selected filters use cream text and a 1px underline. Historical evidence has a written label. Source observations use a native disclosure with wrapping monospace facts. Activity uses true report times with a readable relative label and a full time where available.
 
 ## Do's and Don'ts
 
-- **Do** place original transparent ape cutouts directly on the canvas.
-- **Do** preserve the hierarchy between the display-scale project name and the quieter reading face.
-- **Do** show source and timing context for observations and keep unavailable or stale states visible.
-- **Don't** add portrait backplates, room illustrations, or decorative badges to the watch surface.
-- **Don't** substitute portrait colors or poses for written operational states.
+- **Do** keep the original miniature, room labels, and directory names aligned.
+- **Do** preserve readable room controls, keyboard access, and report access in fallback.
+- **Do** show observation times, source context, and written watch states.
+- **Don't** present an unfinished room as an active project.
+- **Don't** imply investigation activity through ambient character motion.

@@ -27,9 +27,11 @@ def encode_report(report):
 
 def build_site(project):
     project = Path(project).resolve()
-    paths = ["index.html", "styles.css", "app.js", "assets/images/themis-cutout.png",
+    paths = ["index.html", "styles.css", "app.js", "club-scene.js", "club-world.js", "assets/images/themis-cutout.png",
              "assets/fonts/club-display.woff2", "assets/fonts/club-text.woff2",
-             "assets/fonts/montserrat-OFL.txt", "assets/fonts/inter-OFL.txt"]
+             "assets/fonts/montserrat-OFL.txt", "assets/fonts/inter-OFL.txt",
+             "assets/vendor/three/three.module.js", "assets/vendor/three/three.core.js",
+             "assets/vendor/three/OrbitControls.js", "assets/vendor/three/LICENSE"]
     reports = [p for p in ("data/local.json", "data/cloud.json") if (project / p).is_file()]
     if not reports:
         raise ValueError("No public observation report is available")

@@ -2,9 +2,14 @@
 
 **[Open the live clubhouse](https://vg15o2.github.io/bored-ape-watch-club/)**
 
-Themis is the first project ape. It watches project progress and blockers,
-engineering changes, and public product health. Open **Themis** on the page to
-read findings, source evidence, observation times, and activity.
+Explore a real 3D office clubhouse: drag to orbit, scroll or pinch to zoom, and
+select a room to enter. Themis is the first animated project ape. Two more offices
+are under construction for future projects.
+
+Themis watches progress and blockers, engineering changes, and public product
+health. Visit its office or open **Themis reports** for findings, source evidence,
+observation times, and activity. Keyboard controls, animation pause, reduced motion,
+and an HTML fallback keep the reports accessible.
 
 ## What runs
 
@@ -40,7 +45,8 @@ The project site leaves the existing personal GitHub homepage in place.
 Published reports contain bounded project summaries; credentials and raw private
 notes remain local.
 
-The sparse black page uses an original transparent Themis cutout. See the
-[implemented design system](DESIGN.md), [product scope](PRODUCT.md), and
-[accepted visual reference](.impeccable/mocks/06-clean-cutout.png).
-Additional project apes can join as the club grows.
+The minimal olive-and-timber club and articulated ape use original 3D geometry,
+rendered with self-hosted Three.js. See the [3D clubhouse guide](documentation/clubhouse.md),
+[implemented design system](DESIGN.md), and [product scope](PRODUCT.md).
+Additional project apes can join as the club grows. The former portrait mockup
+is retained as design history.

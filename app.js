@@ -135,6 +135,11 @@ function startPage() {
 
   function render() {
     current = mergeReports(retained);
+    const watchStates = Object.values(current.watches).map(watch => watch.state);
+    const clubState = ['attention', 'stale', 'unavailable', 'setup'].find(state => watchStates.includes(state)) || 'watching';
+    window.__watchclubReport = { state: clubState };
+    document.getElementById('club-agent-state').textContent = STATES[clubState] || 'Unavailable';
+    window.dispatchEvent(new CustomEvent('watchclub:report', { detail: window.__watchclubReport }));
     for (const category of CATEGORIES) {
       const watch = current.watches[category];
       const state = document.getElementById(`${category}-state`);
@@ -175,14 +180,17 @@ function startPage() {
     if (!current.activity.length) activity.append(node('li', 'Waiting for the first recorded watch event.', 'empty'));
   }
 
-  function reveal(category = 'all') {
+  function reveal(category = 'all', { scroll = true } = {}) {
     filter = category;
     details.hidden = false;
     open.setAttribute('aria-expanded', 'true');
     renderFindings();
-    details.focus({ preventScroll: true });
-    details.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
+    if (scroll) {
+      details.focus({ preventScroll: true });
+      details.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
+    }
   }
+  window.addEventListener('watchclub:enter-room', event => { if (event.detail.id === 'themis') reveal('all', { scroll: false }); });
   open.addEventListener('click', () => reveal());
   document.getElementById('close-watch').addEventListener('click', () => { details.hidden = true; open.setAttribute('aria-expanded', 'false'); open.focus(); });
   for (const button of document.querySelectorAll('[data-category]')) button.addEventListener('click', () => reveal(button.dataset.category));

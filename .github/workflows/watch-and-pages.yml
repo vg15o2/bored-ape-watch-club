@@ -42,7 +42,7 @@ jobs:
       - name: Verify collector and publication behavior
         run: |
           python3 -m unittest discover -s tests -p 'test_*.py' -v
-          node --test tests/report.test.mjs
+          node --test tests/*.test.mjs
       - name: Observe public Themis endpoints
         run: python3 -m watchclub collect --scope cloud --runtime .runtime/cloud --output data/cloud.json
       - name: Keep the public report for the next observation

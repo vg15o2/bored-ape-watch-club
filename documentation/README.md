@@ -9,6 +9,7 @@ Start here when returning to this project.
 - [Implementation plan](plans/2026-12-03-themis-agent.md)
 - [Runbook: schedules, logs, manual checks and recovery](runbook.md)
 - [Frontend and browser verification](frontend.md)
+- [3D clubhouse, navigation, rendering, and verification](clubhouse.md)
 
 The [clubhouse is live](https://vg15o2.github.io/bored-ape-watch-club/).
 Public reports contain approved project summaries. The installed private runtime

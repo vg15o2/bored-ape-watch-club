@@ -1,128 +1,319 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T11:42:34.469Z",
+  "generatedAt": "2026-12-03T12:32:40.288Z",
   "title": "Design System: Bored Ape Watch Club",
   "extensions": {
     "colorMeta": {
       "ink": {
         "role": "primary",
-        "displayName": "Warm White",
+        "displayName": "Warm Cream",
         "tonalRamp": [
-          "oklch(15% 0.0095 93.6)",
-          "oklch(26% 0.0095 93.6)",
-          "oklch(38% 0.0095 93.6)",
-          "oklch(49% 0.0095 93.6)",
-          "oklch(61% 0.0095 93.6)",
-          "oklch(72% 0.0095 93.6)",
-          "oklch(84% 0.0095 93.6)",
-          "oklch(95% 0.0095 93.6)"
+          "oklch(15% 0.0247 91.6)",
+          "oklch(26% 0.0247 91.6)",
+          "oklch(38% 0.0247 91.6)",
+          "oklch(49% 0.0247 91.6)",
+          "oklch(61% 0.0247 91.6)",
+          "oklch(72% 0.0247 91.6)",
+          "oklch(84% 0.0247 91.6)",
+          "oklch(95% 0.0247 91.6)"
         ]
       },
       "canvas": {
         "role": "neutral",
-        "displayName": "Near Black",
+        "displayName": "Dark Olive",
         "tonalRamp": [
-          "oklch(15% 0.0000 0.0)",
-          "oklch(26% 0.0000 0.0)",
-          "oklch(38% 0.0000 0.0)",
-          "oklch(49% 0.0000 0.0)",
-          "oklch(61% 0.0000 0.0)",
-          "oklch(72% 0.0000 0.0)",
-          "oklch(84% 0.0000 0.0)",
-          "oklch(95% 0.0000 0.0)"
+          "oklch(15% 0.0141 154.1)",
+          "oklch(26% 0.0141 154.1)",
+          "oklch(38% 0.0141 154.1)",
+          "oklch(49% 0.0141 154.1)",
+          "oklch(61% 0.0141 154.1)",
+          "oklch(72% 0.0141 154.1)",
+          "oklch(84% 0.0141 154.1)",
+          "oklch(95% 0.0141 154.1)"
         ]
       },
       "muted": {
         "role": "neutral",
-        "displayName": "Muted Gray",
+        "displayName": "Muted Sage",
         "tonalRamp": [
-          "oklch(15% 0.0072 97.4)",
-          "oklch(26% 0.0072 97.4)",
-          "oklch(38% 0.0072 97.4)",
-          "oklch(49% 0.0072 97.4)",
-          "oklch(61% 0.0072 97.4)",
-          "oklch(72% 0.0072 97.4)",
-          "oklch(84% 0.0072 97.4)",
-          "oklch(95% 0.0072 97.4)"
+          "oklch(15% 0.0288 122.8)",
+          "oklch(26% 0.0288 122.8)",
+          "oklch(38% 0.0288 122.8)",
+          "oklch(49% 0.0288 122.8)",
+          "oklch(61% 0.0288 122.8)",
+          "oklch(72% 0.0288 122.8)",
+          "oklch(84% 0.0288 122.8)",
+          "oklch(95% 0.0288 122.8)"
         ]
       },
       "line": {
         "role": "neutral",
-        "displayName": "Charcoal Rule",
+        "displayName": "Olive Rule",
         "tonalRamp": [
-          "oklch(15% 0.0052 106.7)",
-          "oklch(26% 0.0052 106.7)",
-          "oklch(38% 0.0052 106.7)",
-          "oklch(49% 0.0052 106.7)",
-          "oklch(61% 0.0052 106.7)",
-          "oklch(72% 0.0052 106.7)",
-          "oklch(84% 0.0052 106.7)",
-          "oklch(95% 0.0052 106.7)"
+          "oklch(15% 0.0247 138.5)",
+          "oklch(26% 0.0247 138.5)",
+          "oklch(38% 0.0247 138.5)",
+          "oklch(49% 0.0247 138.5)",
+          "oklch(61% 0.0247 138.5)",
+          "oklch(72% 0.0247 138.5)",
+          "oklch(84% 0.0247 138.5)",
+          "oklch(95% 0.0247 138.5)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Brass",
+        "tonalRamp": [
+          "oklch(15% 0.0902 85.7)",
+          "oklch(26% 0.0902 85.7)",
+          "oklch(38% 0.0902 85.7)",
+          "oklch(49% 0.0902 85.7)",
+          "oklch(61% 0.0902 85.7)",
+          "oklch(72% 0.0902 85.7)",
+          "oklch(84% 0.0902 85.7)",
+          "oklch(95% 0.0902 85.7)"
         ]
       },
       "focus": {
-        "role": "neutral",
+        "role": "primary",
         "displayName": "Warm Focus",
         "tonalRamp": [
-          "oklch(15% 0.0238 90.8)",
-          "oklch(26% 0.0238 90.8)",
-          "oklch(38% 0.0238 90.8)",
-          "oklch(49% 0.0238 90.8)",
-          "oklch(61% 0.0238 90.8)",
-          "oklch(72% 0.0238 90.8)",
-          "oklch(84% 0.0238 90.8)",
-          "oklch(95% 0.0238 90.8)"
+          "oklch(15% 0.0905 83.8)",
+          "oklch(26% 0.0905 83.8)",
+          "oklch(38% 0.0905 83.8)",
+          "oklch(49% 0.0905 83.8)",
+          "oklch(61% 0.0905 83.8)",
+          "oklch(72% 0.0905 83.8)",
+          "oklch(84% 0.0905 83.8)",
+          "oklch(95% 0.0905 83.8)"
+        ]
+      },
+      "room-tag": {
+        "role": "neutral",
+        "displayName": "Tag Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0202 150.8)",
+          "oklch(26% 0.0202 150.8)",
+          "oklch(38% 0.0202 150.8)",
+          "oklch(49% 0.0202 150.8)",
+          "oklch(61% 0.0202 150.8)",
+          "oklch(72% 0.0202 150.8)",
+          "oklch(84% 0.0202 150.8)",
+          "oklch(95% 0.0202 150.8)"
+        ]
+      },
+      "room-tag-active": {
+        "role": "neutral",
+        "displayName": "Raised Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0341 140.1)",
+          "oklch(26% 0.0341 140.1)",
+          "oklch(38% 0.0341 140.1)",
+          "oklch(49% 0.0341 140.1)",
+          "oklch(61% 0.0341 140.1)",
+          "oklch(72% 0.0341 140.1)",
+          "oklch(84% 0.0341 140.1)",
+          "oklch(95% 0.0341 140.1)"
+        ]
+      },
+      "room-tag-line": {
+        "role": "neutral",
+        "displayName": "Tag Border",
+        "tonalRamp": [
+          "oklch(15% 0.0400 130.0)",
+          "oklch(26% 0.0400 130.0)",
+          "oklch(38% 0.0400 130.0)",
+          "oklch(49% 0.0400 130.0)",
+          "oklch(61% 0.0400 130.0)",
+          "oklch(72% 0.0400 130.0)",
+          "oklch(84% 0.0400 130.0)",
+          "oklch(95% 0.0400 130.0)"
+        ]
+      },
+      "room-tag-note": {
+        "role": "neutral",
+        "displayName": "Tag Note",
+        "tonalRamp": [
+          "oklch(15% 0.0279 118.4)",
+          "oklch(26% 0.0279 118.4)",
+          "oklch(38% 0.0279 118.4)",
+          "oklch(49% 0.0279 118.4)",
+          "oklch(61% 0.0279 118.4)",
+          "oklch(72% 0.0279 118.4)",
+          "oklch(84% 0.0279 118.4)",
+          "oklch(95% 0.0279 118.4)"
+        ]
+      },
+      "watching": {
+        "role": "secondary",
+        "displayName": "Watching Green",
+        "tonalRamp": [
+          "oklch(15% 0.0814 128.0)",
+          "oklch(26% 0.0814 128.0)",
+          "oklch(38% 0.0814 128.0)",
+          "oklch(49% 0.0814 128.0)",
+          "oklch(61% 0.0814 128.0)",
+          "oklch(72% 0.0814 128.0)",
+          "oklch(84% 0.0814 128.0)",
+          "oklch(95% 0.0814 128.0)"
+        ]
+      },
+      "attention": {
+        "role": "secondary",
+        "displayName": "Attention Amber",
+        "tonalRamp": [
+          "oklch(15% 0.1321 69.1)",
+          "oklch(26% 0.1321 69.1)",
+          "oklch(38% 0.1321 69.1)",
+          "oklch(49% 0.1321 69.1)",
+          "oklch(61% 0.1321 69.1)",
+          "oklch(72% 0.1321 69.1)",
+          "oklch(84% 0.1321 69.1)",
+          "oklch(95% 0.1321 69.1)"
+        ]
+      },
+      "stale": {
+        "role": "secondary",
+        "displayName": "Stale Tan",
+        "tonalRamp": [
+          "oklch(15% 0.0620 78.3)",
+          "oklch(26% 0.0620 78.3)",
+          "oklch(38% 0.0620 78.3)",
+          "oklch(49% 0.0620 78.3)",
+          "oklch(61% 0.0620 78.3)",
+          "oklch(72% 0.0620 78.3)",
+          "oklch(84% 0.0620 78.3)",
+          "oklch(95% 0.0620 78.3)"
+        ]
+      },
+      "unavailable": {
+        "role": "secondary",
+        "displayName": "Unavailable Terracotta",
+        "tonalRamp": [
+          "oklch(15% 0.1109 37.0)",
+          "oklch(26% 0.1109 37.0)",
+          "oklch(38% 0.1109 37.0)",
+          "oklch(49% 0.1109 37.0)",
+          "oklch(61% 0.1109 37.0)",
+          "oklch(72% 0.1109 37.0)",
+          "oklch(84% 0.1109 37.0)",
+          "oklch(95% 0.1109 37.0)"
+        ]
+      },
+      "setup": {
+        "role": "secondary",
+        "displayName": "Setup Blue",
+        "tonalRamp": [
+          "oklch(15% 0.0298 235.0)",
+          "oklch(26% 0.0298 235.0)",
+          "oklch(38% 0.0298 235.0)",
+          "oklch(49% 0.0298 235.0)",
+          "oklch(61% 0.0298 235.0)",
+          "oklch(72% 0.0298 235.0)",
+          "oklch(84% 0.0298 235.0)",
+          "oklch(95% 0.0298 235.0)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Project Display",
-        "purpose": "The uppercase project heading."
+        "displayName": "Clubhouse Heading",
+        "purpose": "Italic heading over the overview."
+      },
+      "display-mobile": {
+        "displayName": "Mobile Clubhouse Heading",
+        "purpose": "Overview heading at 650px and below."
       },
       "wordmark": {
-        "displayName": "Wordmark",
-        "purpose": "The compact uppercase club identifier."
+        "displayName": "Club Wordmark",
+        "purpose": "Uppercase italic lockup in the masthead."
       },
-      "action": {
-        "displayName": "Primary Action",
-        "purpose": "The italic action that opens the watch."
-      },
-      "lead": {
-        "displayName": "Project Introduction",
-        "purpose": "The one-line description of the watcher."
+      "project": {
+        "displayName": "Project Title",
+        "purpose": "Uppercase italic Themis heading in the report introduction."
       },
       "headline": {
-        "displayName": "Section Heading",
-        "purpose": "Details and activity headings."
+        "displayName": "Report Headline",
+        "purpose": "Section headings in the report area."
+      },
+      "headline-mobile": {
+        "displayName": "Mobile Report Headline",
+        "purpose": "Findings and activity headings at 650px and below."
+      },
+      "room-name": {
+        "displayName": "Room Name",
+        "purpose": "Office names in the directory."
       },
       "title": {
         "displayName": "Finding Title",
-        "purpose": "Titles for individual findings."
+        "purpose": "Titles of individual findings."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Navigation, evidence, and activity text."
+        "purpose": "Report prose and source disclosure."
+      },
+      "compact-body": {
+        "displayName": "Compact Body",
+        "purpose": "Watch rows, next actions, and activity messages."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Navigation, filters, and the report action."
       },
       "label": {
-        "displayName": "Metadata",
-        "purpose": "Evidence labels, timestamps, and secondary controls."
+        "displayName": "Label",
+        "purpose": "Room tags, watch states, and quiet actions."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Scene hints, directory labels, finding metadata, and timestamps."
+      },
+      "caption-mobile": {
+        "displayName": "Mobile Caption",
+        "purpose": "Scene hints, directory status text, and office subtitles at 650px and below."
       },
       "source-facts": {
         "displayName": "Source Facts",
-        "purpose": "Wrapping monospace fact blocks in the source disclosure."
+        "purpose": "Wrapping monospace facts in the source disclosure."
       }
     },
+    "shadows": [
+      {
+        "name": "room-tag",
+        "value": "0 6px 15px #0a100b30",
+        "purpose": "Separates projected room labels from the model."
+      }
+    ],
     "motion": [
+      {
+        "name": "room-transition",
+        "value": "850ms quartic ease-out",
+        "purpose": "Move the camera and orbit target into the selected room."
+      },
+      {
+        "name": "orbit-damping",
+        "value": ".075",
+        "purpose": "Damp orbit away from reduced-motion mode."
+      },
+      {
+        "name": "room-tag-hover",
+        "value": "background .18s",
+        "purpose": "Change the room tag fill."
+      },
+      {
+        "name": "loading-ring",
+        "value": "1s linear infinite",
+        "purpose": "Animate the loading ring while the scene starts."
+      },
       {
         "name": "scroll",
         "value": "smooth",
-        "purpose": "Scroll to page anchors and expanded details."
+        "purpose": "Scroll to anchors and explicitly opened findings."
       },
       {
-        "name": "reduced-motion-scroll",
-        "value": "auto",
-        "purpose": "Use automatic scrolling when reduced motion is requested."
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Disable camera tweening, damping, ambient animation, spinner and tag effects, and smooth scrolling."
       }
     ],
     "breakpoints": [
@@ -132,103 +323,124 @@
       },
       {
         "name": "compact",
-        "value": "900px"
+        "value": "1000px"
       },
       {
         "name": "wide",
-        "value": "1500px"
+        "value": "1600px"
       }
     ]
   },
   "components": [
     {
-      "name": "Open Themis",
+      "name": "Open Themis Reports",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "The main action opens all findings.",
-      "html": "<div class=\"ds-preview-button-primary\"><button class=\"ds-open\" type=\"button\" aria-expanded=\"false\">Open Themis</button></div>",
-      "css": ".ds-preview-button-primary { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-open { padding: .65rem 1.4rem; border: 1px solid var(--ink, #f7f5ee); background: transparent; cursor: pointer; font: italic 800 1.1rem/1.55 ClubDisplay, sans-serif; color: var(--ink, #f7f5ee); border-radius: 0; }\n.ds-open:hover { background: var(--ink, #f7f5ee); color: var(--canvas, #050505); }\n.ds-open:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+      "refersTo": "button-report",
+      "description": "Brass outline for the action that opens all findings.",
+      "html": "<div class=\"ds-preview-button-report\"><button class=\"ds-report\" type=\"button\" aria-expanded=\"false\">Open Themis reports</button></div>",
+      "css": ".ds-preview-button-report { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-report { padding: .65rem 1.2rem; border: 1px solid var(--accent, #d8ba79); border-radius: 2px; background: transparent; color: var(--ink, #f3eddb); font: inherit; font-size: .9rem; cursor: pointer; }\n.ds-report:hover { background: var(--accent, #d8ba79); color: var(--canvas, #171e19); }\n.ds-report:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     },
     {
       "name": "Quiet Text Action",
       "kind": "button",
       "refersTo": "button-quiet",
-      "description": "Used for refresh and closing details.",
+      "description": "Muted text for refresh and closing details.",
       "html": "<div class=\"ds-preview-button-quiet\"><button class=\"ds-quiet\" type=\"button\">Refresh reports</button></div>",
-      "css": ".ds-preview-button-quiet { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-quiet { border: 0; background: transparent; padding: .35rem 0; color: var(--muted, #aaa9a4); font: 400 .875rem/1.55 ClubText, sans-serif; cursor: pointer; }\n.ds-quiet:hover { text-decoration: underline; }\n.ds-quiet:disabled { cursor: wait; opacity: .5; }\n.ds-quiet:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+      "css": ".ds-preview-button-quiet { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-quiet { padding: .35rem 0; border: 0; background: transparent; color: var(--muted, #b5bca8); font: inherit; font-size: .875rem; cursor: pointer; }\n.ds-quiet:hover { text-decoration: underline; text-underline-offset: .25em; }\n.ds-quiet:disabled { opacity: .5; cursor: wait; }\n.ds-quiet:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     },
     {
-      "name": "Watch Navigation",
+      "name": "Masthead Links",
       "kind": "nav",
       "refersTo": "navigation",
-      "description": "The two masthead destinations.",
-      "html": "<div class=\"ds-preview-navigation\"><nav class=\"ds-nav\" aria-label=\"Main navigation\"><a class=\"ds-nav-link\" href=\"#the-watch\">The watch</a><a class=\"ds-nav-link\" href=\"#activity\">Activity</a></nav></div>",
-      "css": ".ds-preview-navigation { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-nav { display: flex; gap: 3rem; }\n.ds-nav-link { text-decoration: none; color: var(--ink, #f7f5ee); text-underline-offset: .3em; }\n.ds-nav-link:hover { text-decoration: underline; }\n.ds-nav-link:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n@media (max-width: 900px) { .ds-nav { gap: 1.5rem; } }\n@media (max-width: 650px) { .ds-nav { gap: 1rem; font-size: .875rem; white-space: nowrap; } }"
+      "description": "Muted links with a cream current state.",
+      "html": "<div class=\"ds-preview-navigation\"><nav class=\"ds-nav\" aria-label=\"Main navigation\"><a class=\"ds-nav-link\" href=\"#clubhouse\" aria-current=\"page\">Clubhouse</a><a class=\"ds-nav-link\" href=\"#the-watch\">Themis</a><a class=\"ds-nav-link\" href=\"https://github.com/vg15o2/bored-ape-watch-club/tree/main/documentation\" target=\"_blank\" rel=\"noopener noreferrer\">Docs</a></nav></div>",
+      "css": ".ds-preview-navigation { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-nav { display: flex; gap: 2.4rem; font-size: .9rem; }\n.ds-nav-link { color: var(--muted, #b5bca8); text-decoration: none; text-underline-offset: .25em; }\n.ds-nav-link:hover, .ds-nav-link[aria-current] { color: var(--ink, #f3eddb); }\n.ds-nav-link:hover { text-decoration: underline; }\n@media (max-width: 650px) { .ds-nav { gap: 1rem; font-size: .8125rem; } .ds-nav-link:last-child { display: none; } }\n.ds-nav-link:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
+    },
+    {
+      "name": "Scene Tools",
+      "kind": "custom",
+      "refersTo": "scene-tool",
+      "description": "In the club, these named controls restore the overview, zoom, and pause ambient animation.",
+      "html": "<div class=\"ds-preview-scene-tool\"><div class=\"ds-tools\" aria-label=\"3D view controls\"><button class=\"ds-tool\" type=\"button\" aria-label=\"Show the whole clubhouse\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 10 9-7 9 7v10H3Z M9 20v-7h6v7\"/></svg></button><button class=\"ds-tool\" type=\"button\" aria-label=\"Zoom in\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg></button><button class=\"ds-tool\" type=\"button\" aria-label=\"Zoom out\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14\"/></svg></button><button class=\"ds-tool\" type=\"button\" aria-label=\"Pause ambient animation\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path class=\"ds-pause-path\" d=\"M8 5v14M16 5v14\"/><path class=\"ds-play-path\" d=\"m8 5 11 7-11 7Z\"/></svg></button></div></div>",
+      "css": ".ds-preview-scene-tool { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-tools { display: flex; gap: 6px; }\n.ds-tool { display: grid; place-items: center; width: 40px; height: 40px; color: var(--muted, #b5bca8); background: var(--canvas, #171e19); border: 1px solid var(--line, #465043); border-radius: 3px; cursor: pointer; }\n.ds-tool:hover { color: var(--ink, #f3eddb); border-color: var(--muted, #b5bca8); }\n.ds-tool svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }\n@media (max-width: 650px) { .ds-tools { flex-direction: column; gap: 5px; } .ds-tool { width: 36px; height: 36px; background: #171e19b8; } }\n.ds-tool:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }\n.ds-play-path, .ds-tool[aria-pressed=\"true\"] .ds-pause-path { display: none; } .ds-tool[aria-pressed=\"true\"] .ds-play-path { display: block; }"
+    },
+    {
+      "name": "Room Tag",
+      "kind": "button",
+      "refersTo": "room-tag",
+      "description": "A projected HTML label with a report status dot for Themis.",
+      "html": "<div class=\"ds-preview-room-tag\" data-state=\"watching\"><button class=\"ds-tag ds-tag-themis\" type=\"button\" aria-pressed=\"false\"><span class=\"ds-tag-dot\" aria-hidden=\"true\"></span><span>Themis</span><span class=\"ds-tag-note\">Visit office</span></button></div>",
+      "css": ".ds-preview-room-tag { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-tag { display: flex; gap: 8px; align-items: center; padding: 8px 12px; color: var(--ink, #f3eddb); font: inherit; font-size: .875rem; background: #202a22; border: 1px solid #77846b; border-radius: 2px; white-space: nowrap; box-shadow: 0 6px 15px #0a100b30; transition: background .18s; cursor: pointer; }\n.ds-tag-themis { border-color: var(--accent, #d8ba79); }\n.ds-tag:hover, .ds-tag[aria-pressed=\"true\"] { background: #334130; border-color: var(--accent, #d8ba79); }\n.ds-tag-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--active, #bbd59c); }\n.ds-tag-note { color: #c3c8b4; font-size: .8125rem; }\n@media (max-width: 650px) { .ds-tag { padding: 6px 9px; font-size: .8125rem; } .ds-tag-note { display: none; } }\n@media (prefers-reduced-motion: reduce) { .ds-tag { transition: none; } }\n.ds-tag:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }\n.ds-preview-room-tag[data-state=\"attention\"] .ds-tag-dot { background: #ffb761; }\n.ds-preview-room-tag[data-state=\"stale\"] .ds-tag-dot { background: #c4aa82; }\n.ds-preview-room-tag[data-state=\"unavailable\"] .ds-tag-dot { background: #e79178; }\n.ds-preview-room-tag[data-state=\"setup\"] .ds-tag-dot { background: #a0b5c2; }"
+    },
+    {
+      "name": "Office Directory",
+      "kind": "custom",
+      "refersTo": "room-directory",
+      "description": "The HTML route to every room, with state in words.",
+      "html": "<div class=\"ds-preview-room-directory\"><div class=\"ds-room-links\" aria-label=\"Choose a project office\"><button class=\"ds-room\" type=\"button\" aria-pressed=\"true\"><span class=\"ds-room-name\">Themis</span><span class=\"ds-room-state\">Watching</span><span class=\"ds-room-enter\">Visit office</span></button><button class=\"ds-room\" type=\"button\" aria-pressed=\"false\"><span class=\"ds-room-name\">Next project</span><span class=\"ds-room-state\">Under construction</span><span class=\"ds-room-enter\">Take a peek</span></button><button class=\"ds-room\" type=\"button\" aria-pressed=\"false\"><span class=\"ds-room-name\">More to come</span><span class=\"ds-room-state\">Under construction</span><span class=\"ds-room-enter\">Take a peek</span></button></div></div>",
+      "css": ".ds-preview-room-directory { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-room-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }\n.ds-room { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 1rem; padding: .6rem 0 .8rem; border: 0; border-bottom: 1px solid transparent; background: transparent; color: var(--ink, #f3eddb); font: inherit; text-align: left; cursor: pointer; }\n.ds-room + .ds-room { padding-left: 2rem; border-left: 1px solid var(--line, #465043); }\n.ds-room:hover, .ds-room[aria-pressed=\"true\"] { border-bottom-color: var(--accent, #d8ba79); }\n.ds-room-name { font-size: 1.2rem; font-weight: 500; }\n.ds-room-state { grid-column: 1; margin-top: .25rem; color: var(--muted, #b5bca8); font-size: .875rem; }\n.ds-room-enter { grid-column: 2; grid-row: 1 / 3; align-self: center; color: var(--accent, #d8ba79); font-size: .8125rem; }\n@media (max-width: 1000px) { .ds-room-links { gap: 1rem; } .ds-room + .ds-room { padding-left: 1rem; } .ds-room-enter { display: none; } }\n@media (max-width: 650px) { .ds-room-links { gap: 10px; } .ds-room { display: flex; flex-direction: column; } .ds-room + .ds-room { padding-left: 10px; } .ds-room-name { font-size: .95rem; } .ds-room-state { font-size: .75rem; } }\n.ds-room:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     },
     {
       "name": "Watch Row",
       "kind": "button",
       "refersTo": "watch-row",
-      "description": "Category and report state share one row.",
-      "html": "<div class=\"ds-preview-watch-row\"><button class=\"ds-watch-row\" type=\"button\"><span class=\"ds-watch-label\">Product health</span><span class=\"ds-watch-state\">Watching</span></button></div>",
-      "css": ".ds-preview-watch-row { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-watch-row { display: flex; justify-content: space-between; gap: 1.5rem; align-items: baseline; width: 100%; min-height: 2.45rem; padding: .25rem 0; border: 0; background: transparent; text-align: left; font-size: 1.1rem; font-family: ClubText, sans-serif; font-weight: 400; line-height: 1.55; cursor: pointer; color: var(--ink, #f7f5ee); }\n.ds-watch-state { color: var(--muted, #aaa9a4); font-size: .95rem; white-space: nowrap; }\n.ds-watch-row:hover .ds-watch-label { text-decoration: underline; text-underline-offset: .3em; }\n.ds-watch-row:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n@media (max-width: 900px) { .ds-watch-row { font-size: 1rem; gap: .8rem; } }\n@media (max-width: 650px) { .ds-watch-row { min-height: 2.5rem; } }"
+      "description": "A watch category paired with its written state.",
+      "html": "<div class=\"ds-preview-watch-row\"><button class=\"ds-watch\" type=\"button\"><span class=\"ds-watch-label\">Product health</span><span class=\"ds-watch-state\">Watching</span></button></div>",
+      "css": ".ds-preview-watch-row { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-watch { display: flex; justify-content: space-between; width: 100%; gap: 1rem; padding: .5rem 0; border: 0; background: transparent; color: var(--ink, #f3eddb); font: inherit; font-size: .95rem; text-align: left; cursor: pointer; }\n.ds-watch-state { color: var(--muted, #b5bca8); font-size: .875rem; }\n.ds-watch:hover .ds-watch-label { text-decoration: underline; text-underline-offset: .25em; }\n.ds-watch:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     },
     {
       "name": "Findings Filters",
       "kind": "custom",
       "refersTo": "filter",
-      "description": "The selected category has a warm underline.",
+      "description": "The selected category uses a cream underline.",
       "html": "<div class=\"ds-preview-filter\"><div class=\"ds-filters\" role=\"group\" aria-label=\"Filter findings\"><button class=\"ds-filter\" type=\"button\" aria-pressed=\"true\">All</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Progress</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Engineering</button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Health</button></div></div>",
-      "css": ".ds-preview-filter { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-filters { display: flex; gap: .8rem 1.5rem; flex-wrap: wrap; }\n.ds-filter { border: 0; border-bottom: 1px solid transparent; padding: .4rem 0; background: transparent; color: var(--muted, #aaa9a4); font: inherit; cursor: pointer; }\n.ds-filter[aria-pressed=\"true\"] { color: var(--ink, #f7f5ee); border-color: var(--ink, #f7f5ee); }\n.ds-filter:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }"
+      "css": ".ds-preview-filter { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-filters { display: flex; flex-wrap: wrap; gap: 1.7rem; margin: 1.5rem 0; }\n.ds-filter { padding: .4rem 0; border: 0; border-bottom: 1px solid transparent; background: transparent; color: var(--muted, #b5bca8); font: inherit; font-size: .9rem; cursor: pointer; }\n.ds-filter[aria-pressed=\"true\"] { color: var(--ink, #f3eddb); border-bottom-color: var(--ink, #f3eddb); }\n@media (max-width: 650px) { .ds-filters { gap: 1.2rem; } }\n.ds-filter:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     },
     {
       "name": "Evidence Finding",
       "kind": "custom",
       "refersTo": "finding",
-      "description": "A ruled row with state, title, and evidence metadata.",
-      "html": "<div class=\"ds-preview-finding\"><article class=\"ds-finding\"><div class=\"ds-finding-meta\">Product health · Observation</div><h3 class=\"ds-finding-title\">Public homepage responded</h3><p class=\"ds-finding-copy\">The public endpoint returned HTTP 200.</p><p class=\"ds-finding-copy ds-finding-meta\">Evidence: Public homepage. Last recorded 7 min ago.</p></article></div>",
-      "css": ".ds-preview-finding { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-finding { padding-block: 1.5rem; border-top: 1px solid var(--line, #353532); }\n.ds-finding-title { font-size: 1.1rem; font-weight: 500; margin: .35rem 0; }\n.ds-finding-copy { max-width: 72ch; margin: .6rem 0; }\n.ds-finding-meta { color: var(--muted, #aaa9a4); font-size: .875rem; }\n.ds-finding.ds-historical { color: var(--muted, #aaa9a4); }"
+      "description": "A sample ruled row with state, title, and evidence metadata.",
+      "html": "<div class=\"ds-preview-finding\"><article class=\"ds-finding\"><div class=\"ds-finding-meta\">Product health · Historical evidence</div><h3>Example finding</h3><p class=\"ds-finding-meta\">Evidence: Example source.</p></article></div>",
+      "css": ".ds-preview-finding { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-finding { padding: 1.3rem 0; border-top: 1px solid var(--line, #465043); color: var(--muted, #b5bca8); }\n.ds-finding h3 { margin: .3rem 0 .6rem; font-size: 1.1rem; font-weight: 500; }\n.ds-finding p { margin: .6rem 0; max-width: 72ch; }\n.ds-finding-meta { color: var(--muted, #b5bca8); font-size: .8125rem; }"
     },
     {
       "name": "Source Disclosure",
       "kind": "custom",
       "refersTo": "source-disclosure",
-      "description": "Native disclosure for source observations.",
-      "html": "<div class=\"ds-preview-source-disclosure\"><details><summary class=\"ds-source-summary\">Inspect source observations</summary><article class=\"ds-source\"><h3 class=\"ds-source-title\">Public homepage</h3><pre class=\"ds-source-facts\">{ \"status\": 200 }</pre></article></details></div>",
-      "css": ".ds-preview-source-disclosure { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-source-summary { cursor: pointer; padding-block: .5rem; }\n.ds-source-summary:focus-visible { outline: 2px solid var(--focus, #ded8c7); outline-offset: 6px; }\n.ds-source { padding-block: 1.25rem; border-top: 1px solid var(--line, #353532); }\n.ds-source-title { margin: 0 0 .3rem; font-size: 1rem; font-weight: 500; }\n.ds-source-facts { font: .875rem/1.6 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--muted, #aaa9a4); }"
-    },
-    {
-      "name": "Activity Row",
-      "kind": "custom",
-      "refersTo": "activity-time",
-      "description": "A plain message and a muted observation time.",
-      "html": "<div class=\"ds-preview-activity-time\"><div class=\"ds-activity\"><p class=\"ds-activity-message\">Public homepage: Responded to a public check</p><time class=\"ds-activity-time\">7 min ago</time></div></div>",
-      "css": ".ds-preview-activity-time { background: var(--canvas, #050505); color: var(--ink, #f7f5ee); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-activity { display: flex; gap: 2rem; justify-content: space-between; padding: .7rem 0; }\n.ds-activity-message { margin: 0; max-width: 75ch; }\n.ds-activity-time { color: var(--muted, #aaa9a4); white-space: nowrap; font-size: .875rem; font-variant-numeric: tabular-nums; }\n@media (max-width: 650px) { .ds-activity { flex-direction: column; gap: .25rem; padding-block: .9rem; } }"
+      "description": "Native disclosure for wrapping source facts.",
+      "html": "<div class=\"ds-preview-source-disclosure\"><details><summary class=\"ds-source-summary\">Inspect source observations</summary><article class=\"ds-source\"><h3>Example source</h3><pre>{ \"scope\": \"example\" }</pre></article></details></div>",
+      "css": ".ds-preview-source-disclosure { background: var(--canvas, #171e19); color: var(--ink, #f3eddb); font: 400 1rem/1.55 ClubText, sans-serif; }\n.ds-source-summary { padding: .75rem 0; color: var(--muted, #b5bca8); cursor: pointer; }\n.ds-source { margin-top: 1.3rem; padding-top: 1.3rem; border-top: 1px solid var(--line, #465043); }\n.ds-source h3 { margin: 0; font-size: 1rem; font-weight: 500; }\n.ds-source pre { color: var(--muted, #b5bca8); font: .875rem/1.6 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }\n.ds-source-summary:focus-visible { outline: 2px solid var(--focus, #f0cf8e); outline-offset: 5px; }"
     }
   ],
   "narrative": {
-    "northStar": "A Sparse Collectible Ape Club",
-    "overview": "Generous black space, a heavy italic project name, and one original ape portrait give the watch its clubhouse character. The approved comp establishes the composition and the transparent, cropped portrait. [Clean cutout comp](.impeccable/mocks/06-clean-cutout.png)\n\nPlain watch rows show current states at a glance. Observation times sit beside the work they describe, and the detail view gives findings, next actions, and source observations room to read.",
+    "northStar": "The Cutaway Clubhouse",
+    "overview": "An original, real-time architectural miniature gives the watch a physical home. The cutaway opens onto a furnished office for Themis on the left and two visibly unfinished rooms on the right. Warm timber, an italic club wordmark, and a few purposeful props give the office its character.\n\nThe dark olive stage continues into the site chrome and report pages. Compact room labels and plain office buttons connect the scene to a report surface with readable findings, observation times, and source evidence.",
     "keyCharacteristics": [
-      "One original head-and-shoulders ape directly on the black canvas.",
-      "Broad negative space, a compact wordmark, and a single display-scale project name.",
-      "Named watch states, restrained controls, and source evidence in plain text."
+      "An open-sided office miniature with a furnished room and two rooms under construction.",
+      "A continuous dark olive canvas, warm cream type, and restrained brass trim.",
+      "An original animated ape and report states named in text."
     ],
     "rules": [
       {
         "name": "The Named State Rule",
-        "body": "Express monitoring states in words and pair them with observation times when available.",
+        "body": "Show the watch state in words and preserve its observation time when available. Themis’s room dot and monitor signal supplement the written state.",
         "section": "colors"
+      },
+      {
+        "name": "The Model Carries the Depth Rule",
+        "body": "Let the architecture carry the scene’s depth and keep the report surfaces flat.",
+        "section": "elevation"
       }
     ],
     "dos": [
-      "Do place original transparent ape cutouts directly on the canvas.",
-      "Do preserve the hierarchy between the display-scale project name and the quieter reading face.",
-      "Do show source and timing context for observations and keep unavailable or stale states visible."
+      "Do keep the original miniature, room labels, and directory names aligned.",
+      "Do preserve readable room controls, keyboard access, and report access in fallback.",
+      "Do show observation times, source context, and written watch states."
     ],
     "donts": [
-      "Don't add portrait backplates, room illustrations, or decorative badges to the watch surface.",
-      "Don't substitute portrait colors or poses for written operational states."
+      "Don't present an unfinished room as an active project.",
+      "Don't imply investigation activity through ambient character motion."
     ]
   }
 }

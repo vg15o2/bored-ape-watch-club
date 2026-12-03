@@ -93,13 +93,16 @@ class OperationsTests(unittest.TestCase):
         self.project.mkdir()
 
     def make_site(self):
-        for name in ["index.html", "styles.css", "app.js"]:
+        for name in ["index.html", "styles.css", "app.js", "club-scene.js", "club-world.js"]:
             (self.project / name).write_text("public website")
         (self.project / "assets/images").mkdir(parents=True)
         (self.project / "assets/images/themis-cutout.png").write_bytes(b"public image")
         (self.project / "assets/fonts").mkdir()
         for name in ["club-display.woff2", "club-text.woff2", "montserrat-OFL.txt", "inter-OFL.txt"]:
             (self.project / "assets/fonts" / name).write_bytes(b"public font asset")
+        (self.project / "assets/vendor/three").mkdir(parents=True)
+        for name in ["three.module.js", "three.core.js", "OrbitControls.js", "LICENSE"]:
+            (self.project / "assets/vendor/three" / name).write_bytes(b"public licensed library")
         (self.project / "data").mkdir()
         (self.project / "data/local.json").write_text(json.dumps(public_report()))
 
@@ -109,7 +112,7 @@ class OperationsTests(unittest.TestCase):
         (self.project / "data/raw-private.json").write_text('{"private":"PRIVATE_CREDENTIAL"}')
         output = ops.build_site(self.project)
         files = {str(p.relative_to(output)) for p in output.rglob("*") if p.is_file()}
-        self.assertEqual(files, {"index.html", "styles.css", "app.js", "assets/images/themis-cutout.png", "assets/fonts/club-display.woff2", "assets/fonts/club-text.woff2", "assets/fonts/montserrat-OFL.txt", "assets/fonts/inter-OFL.txt", "data/local.json", ".nojekyll"})
+        self.assertEqual(files, {"index.html", "styles.css", "app.js", "club-scene.js", "club-world.js", "assets/images/themis-cutout.png", "assets/fonts/club-display.woff2", "assets/fonts/club-text.woff2", "assets/fonts/montserrat-OFL.txt", "assets/fonts/inter-OFL.txt", "assets/vendor/three/three.module.js", "assets/vendor/three/three.core.js", "assets/vendor/three/OrbitControls.js", "assets/vendor/three/LICENSE", "data/local.json", ".nojekyll"})
         self.assertFalse(any(b"PRIVATE_CREDENTIAL" in p.read_bytes() for p in output.rglob("*") if p.is_file()))
 
     def test_symlink_cannot_smuggle_private_asset_into_site(self):

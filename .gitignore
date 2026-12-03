@@ -10,3 +10,6 @@ __pycache__/
 .superpowers/
 *.key
 *.pem
+.worktrees/
+logs/
+_site/
